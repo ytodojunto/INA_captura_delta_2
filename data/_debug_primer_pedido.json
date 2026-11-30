@@ -1,54 +1,61 @@
 {
-  "url_pedida": "https://alerta.ina.gob.ar/pub/datos/datos?timeStart=2026-11-28&timeEnd=2026-11-29&siteCode=19&varId=2&format=json",
+  "url_pedida": "https://alerta.ina.gob.ar/pub/datos/datos?timeStart=2026-11-29&timeEnd=2026-11-30&siteCode=19&varId=2&format=json",
   "respuesta_cruda": {
     "requestHeader": {
       "request": "datos",
-      "timeStart": "2026-11-28",
-      "timeEnd": "2026-11-29",
+      "timeStart": "2026-11-29",
+      "timeEnd": "2026-11-30",
       "siteCode": "19",
       "varId": "2",
       "format": "json"
     },
     "responseHeader": {
-      "queryUrl": "request=datos&timeStart=2026-11-28&timeEnd=2026-11-29&siteCode=19&varId=2&format=json",
-      "timeEnd": "20261129T000000",
-      "timeStart": "20261128T000000",
+      "creationTime": "2026-11-30T19:02:21-03:00",
       "seriesid": 19,
+      "timeStart": "20261129T000000",
+      "timeEnd": "20261130T000000",
+      "sitecode": 19,
       "sitemetadata": {
-        "red_name": "escalas Prefectura Nacional",
-        "siteCode": 19,
-        "estacion_abrev": "CORR",
         "geom": {
-          "type": "Point",
           "coordinates": [
             -58.8388696,
             -27.46364349
-          ]
+          ],
+          "type": "Point"
         },
-        "redId": 10
+        "red_name": "escalas Prefectura Nacional",
+        "siteCode": 19,
+        "redId": 10,
+        "estacion_abrev": "CORR"
       },
-      "seriesmetadata": {
-        "proc_abrev": "medicion",
-        "varId": 2,
-        "var_abrev": "altura",
-        "unitId": 11,
-        "procId": 1,
-        "seriesId": 19,
-        "unit_abrev": "m"
-      },
-      "request": "datos",
-      "creationTime": "2026-11-29T14:27:32-03:00",
       "seriesId": "19\n",
-      "responseTimestamp": "2026-11-29T14:27:32",
-      "sitecode": 19
+      "request": "datos",
+      "queryUrl": "request=datos&timeStart=2026-11-29&timeEnd=2026-11-30&siteCode=19&varId=2&format=json",
+      "seriesmetadata": {
+        "var_abrev": "altura",
+        "unit_abrev": "m",
+        "unitId": 11,
+        "seriesId": 19,
+        "varId": 2,
+        "proc_abrev": "medicion",
+        "procId": 1
+      },
+      "responseTimestamp": "2026-11-30T19:02:21"
     },
     "data": [
       {
-        "obs_id": 29912592175,
-        "timestart": "2026-11-28T00:00:00",
-        "timeend": "2026-11-28T00:00:00",
-        "valor": 5.73,
-        "timeupdate": "2026-11-28T12:00:26.759082"
+        "obs_id": 29934290702,
+        "timestart": "2026-11-29T00:00:00",
+        "timeend": "2026-11-29T00:00:00",
+        "valor": 5.91,
+        "timeupdate": "2026-11-30T13:39:50.408282"
+      },
+      {
+        "obs_id": 29934290703,
+        "timestart": "2026-11-30T00:00:00",
+        "timeend": "2026-11-30T00:00:00",
+        "valor": 6.07,
+        "timeupdate": "2026-11-30T13:39:50.408282"
       }
     ]
   }
