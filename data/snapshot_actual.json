@@ -1,154 +1,190 @@
 {
-  "generado_en": "2026-12-09T12:47:36.613483Z",
+  "generado_en": "2026-12-10T04:09:40.767473Z",
   "estaciones": {
     "corrientes": {
       "sitecode": 19,
       "modelo": "tabprono",
-      "corrida_forecastdate": "2026-12-04T00:00:00",
-      "corid": 1259350,
-      "n_puntos": 1,
+      "corrida_forecastdate": "2026-12-09T00:00:00",
+      "corid": 1259661,
+      "n_puntos": 2,
       "serie": [
         {
           "timestart": "2026-12-15T00:00:00",
-          "min": 6.1,
-          "central": 6.53,
-          "max": 6.9
+          "min": 6.5,
+          "central": 6.82,
+          "max": 7.3
+        },
+        {
+          "timestart": "2026-12-22T00:00:00",
+          "min": 7.2,
+          "central": 7.69,
+          "max": 8
         }
       ]
     },
     "barranqueras": {
       "sitecode": 20,
       "modelo": "tabprono",
-      "corrida_forecastdate": "2026-12-04T00:00:00",
-      "corid": 1259350,
-      "n_puntos": 1,
+      "corrida_forecastdate": "2026-12-09T00:00:00",
+      "corid": 1259661,
+      "n_puntos": 2,
       "serie": [
         {
           "timestart": "2026-12-15T00:00:00",
-          "min": 6.1,
-          "central": 6.44,
-          "max": 6.9
+          "min": 6.4,
+          "central": 6.69,
+          "max": 7.2
+        },
+        {
+          "timestart": "2026-12-22T00:00:00",
+          "min": 7.2,
+          "central": 7.56,
+          "max": 8
         }
       ]
     },
     "goya": {
       "sitecode": 23,
       "modelo": "tabprono",
-      "corrida_forecastdate": "2026-12-04T00:00:00",
-      "corid": 1259350,
-      "n_puntos": 1,
+      "corrida_forecastdate": "2026-12-09T00:00:00",
+      "corid": 1259661,
+      "n_puntos": 2,
       "serie": [
         {
           "timestart": "2026-12-15T00:00:00",
-          "min": 5.3,
-          "central": 5.51,
+          "min": 5.4,
+          "central": 5.64,
           "max": 6
+        },
+        {
+          "timestart": "2026-12-22T00:00:00",
+          "min": 5.9,
+          "central": 6.33,
+          "max": 6.7
         }
       ]
     },
     "parana_ciudad": {
       "sitecode": 29,
       "modelo": "tabprono",
-      "corrida_forecastdate": "2026-12-04T00:00:00",
-      "corid": 1259350,
-      "n_puntos": 1,
+      "corrida_forecastdate": "2026-12-09T00:00:00",
+      "corid": 1259661,
+      "n_puntos": 2,
       "serie": [
         {
           "timestart": "2026-12-15T00:00:00",
+          "min": 4.8,
+          "central": 5.16,
+          "max": 5.4
+        },
+        {
+          "timestart": "2026-12-22T00:00:00",
           "min": 5,
-          "central": 5.24,
-          "max": 5.6
+          "central": 5.46,
+          "max": 5.7
         }
       ]
     },
     "santa_fe": {
       "sitecode": 30,
       "modelo": "tabprono",
-      "corrida_forecastdate": "2026-12-04T00:00:00",
-      "corid": 1259350,
-      "n_puntos": 1,
+      "corrida_forecastdate": "2026-12-09T00:00:00",
+      "corid": 1259661,
+      "n_puntos": 2,
       "serie": [
         {
           "timestart": "2026-12-15T00:00:00",
-          "min": 5.2,
-          "central": 5.38,
-          "max": 5.8
+          "min": 5,
+          "central": 5.34,
+          "max": 5.6
+        },
+        {
+          "timestart": "2026-12-22T00:00:00",
+          "min": 5.1,
+          "central": 5.63,
+          "max": 5.9
         }
       ]
     },
     "diamante": {
       "sitecode": 31,
       "modelo": "parana_estacional_sissa",
-      "corrida_forecastdate": "2026-12-08T09:00:00",
-      "corid": 1259251,
+      "corrida_forecastdate": "2026-12-09T09:00:00",
+      "corid": 1259675,
       "n_puntos": 2,
       "serie": [
         {
           "timestart": "2026-12-13T00:00:00",
           "min": 4.53,
           "central": 5.02,
-          "max": 5.55
+          "max": 5.54
         },
         {
           "timestart": "2026-12-20T00:00:00",
-          "min": 4.46,
-          "central": 4.99,
-          "max": 5.57
+          "min": 4.49,
+          "central": 5.02,
+          "max": 5.6
         }
       ]
     },
     "san_lorenzo_san_martin": {
       "sitecode": 33,
       "modelo": "parana_estacional_sissa",
-      "corrida_forecastdate": "2026-12-08T09:00:00",
-      "corid": 1259251,
+      "corrida_forecastdate": "2026-12-09T09:00:00",
+      "corid": 1259675,
       "n_puntos": 2,
       "serie": [
         {
           "timestart": "2026-12-13T00:00:00",
-          "min": 4.28,
-          "central": 4.77,
-          "max": 5.31
+          "min": 4.26,
+          "central": 4.76,
+          "max": 5.29
         },
         {
           "timestart": "2026-12-20T00:00:00",
-          "min": 4.13,
-          "central": 4.68,
-          "max": 5.26
+          "min": 4.14,
+          "central": 4.69,
+          "max": 5.28
         }
       ]
     },
     "rosario": {
       "sitecode": 34,
       "modelo": "tabprono",
-      "corrida_forecastdate": "2026-12-04T00:00:00",
-      "corid": 1259350,
-      "n_puntos": 1,
+      "corrida_forecastdate": "2026-12-09T00:00:00",
+      "corid": 1259661,
+      "n_puntos": 2,
       "serie": [
         {
           "timestart": "2026-12-15T00:00:00",
           "min": 4.5,
-          "central": 4.78,
+          "central": 4.83,
           "max": 5.1
+        },
+        {
+          "timestart": "2026-12-22T00:00:00",
+          "min": 4.6,
+          "central": 4.99,
+          "max": 5.3
         }
       ]
     },
     "villa_constitucion": {
       "sitecode": 35,
       "modelo": "parana_estacional_sissa",
-      "corrida_forecastdate": "2026-12-08T09:00:00",
-      "corid": 1259251,
+      "corrida_forecastdate": "2026-12-09T09:00:00",
+      "corid": 1259675,
       "n_puntos": 2,
       "serie": [
         {
           "timestart": "2026-12-13T00:00:00",
-          "min": 3.21,
-          "central": 3.67,
+          "min": 3.2,
+          "central": 3.66,
           "max": 4.09
         },
         {
           "timestart": "2026-12-20T00:00:00",
-          "min": 3.08,
+          "min": 3.09,
           "central": 3.59,
           "max": 4.08
         }
@@ -157,2292 +193,1788 @@
     "san_nicolas": {
       "sitecode": 36,
       "modelo": "288_ajuste_salidas",
-      "corrida_forecastdate": "2026-12-09T06:25:15.142",
-      "corid": 1259360,
-      "n_puntos": 94,
+      "corrida_forecastdate": "2026-12-09T21:25:03.63",
+      "corid": 1259671,
+      "n_puntos": 70,
       "serie": [
         {
-          "timestart": "2026-12-09T00:00:00",
-          "min": 3.47745,
-          "central": 3.57,
-          "max": 3.71021
-        },
-        {
-          "timestart": "2026-12-09T01:00:00",
-          "min": 3.47745,
-          "central": 3.57,
-          "max": 3.71021
-        },
-        {
-          "timestart": "2026-12-09T02:00:00",
-          "min": 3.47745,
-          "central": 3.57,
-          "max": 3.71021
-        },
-        {
-          "timestart": "2026-12-09T03:00:00",
-          "min": 3.47745,
-          "central": 3.57,
-          "max": 3.71021
-        },
-        {
-          "timestart": "2026-12-09T04:00:00",
-          "min": 3.47745,
-          "central": 3.57,
-          "max": 3.71021
-        },
-        {
-          "timestart": "2026-12-09T05:00:00",
-          "min": 3.47745,
-          "central": 3.57,
-          "max": 3.71021
-        },
-        {
-          "timestart": "2026-12-09T06:00:00",
-          "min": 3.47745,
-          "central": 3.57,
-          "max": 3.71021
-        },
-        {
-          "timestart": "2026-12-09T07:00:00",
-          "min": 3.47745,
-          "central": 3.57,
-          "max": 3.71021
-        },
-        {
-          "timestart": "2026-12-09T08:00:00",
-          "min": 3.47745,
-          "central": 3.57,
-          "max": 3.71021
-        },
-        {
-          "timestart": "2026-12-09T09:00:00",
-          "min": 3.47745,
-          "central": 3.57,
-          "max": 3.71021
-        },
-        {
-          "timestart": "2026-12-09T10:00:00",
-          "min": 3.47745,
-          "central": 3.57,
-          "max": 3.71021
-        },
-        {
-          "timestart": "2026-12-09T11:00:00",
-          "min": 3.47745,
-          "central": 3.57,
-          "max": 3.71021
-        },
-        {
-          "timestart": "2026-12-09T12:00:00",
-          "min": 3.47745,
-          "central": 3.57,
-          "max": 3.71021
-        },
-        {
-          "timestart": "2026-12-09T13:00:00",
-          "min": 3.47745,
-          "central": 3.57,
-          "max": 3.71021
-        },
-        {
-          "timestart": "2026-12-09T14:00:00",
-          "min": 3.47745,
-          "central": 3.57,
-          "max": 3.71021
-        },
-        {
-          "timestart": "2026-12-09T15:00:00",
-          "min": 3.47745,
-          "central": 3.57,
-          "max": 3.71021
-        },
-        {
-          "timestart": "2026-12-09T16:00:00",
-          "min": 3.47745,
-          "central": 3.57,
-          "max": 3.71021
-        },
-        {
-          "timestart": "2026-12-09T17:00:00",
-          "min": 3.47745,
-          "central": 3.57,
-          "max": 3.71021
-        },
-        {
-          "timestart": "2026-12-09T18:00:00",
-          "min": 3.47745,
-          "central": 3.57,
-          "max": 3.71021
-        },
-        {
-          "timestart": "2026-12-09T19:00:00",
-          "min": 3.47745,
-          "central": 3.57,
-          "max": 3.71021
-        },
-        {
-          "timestart": "2026-12-09T20:00:00",
-          "min": 3.47745,
-          "central": 3.57,
-          "max": 3.71021
-        },
-        {
-          "timestart": "2026-12-09T21:00:00",
-          "min": 3.47745,
-          "central": 3.57,
-          "max": 3.71021
-        },
-        {
-          "timestart": "2026-12-09T22:00:00",
-          "min": 3.47745,
-          "central": 3.57,
-          "max": 3.71021
-        },
-        {
-          "timestart": "2026-12-09T23:00:00",
-          "min": 3.47745,
-          "central": 3.57,
-          "max": 3.71021
-        },
-        {
           "timestart": "2026-12-10T00:00:00",
-          "min": 3.47745,
+          "min": 3.47932,
           "central": 3.57,
-          "max": 3.71021
+          "max": 3.71356
         },
         {
           "timestart": "2026-12-10T01:00:00",
-          "min": 3.47745,
+          "min": 3.47932,
           "central": 3.57,
-          "max": 3.71021
+          "max": 3.71356
         },
         {
           "timestart": "2026-12-10T02:00:00",
-          "min": 3.47745,
+          "min": 3.47932,
           "central": 3.57,
-          "max": 3.71021
+          "max": 3.71356
         },
         {
           "timestart": "2026-12-10T03:00:00",
-          "min": 3.47745,
+          "min": 3.47932,
           "central": 3.57,
-          "max": 3.71021
+          "max": 3.71356
         },
         {
           "timestart": "2026-12-10T04:00:00",
-          "min": 3.47745,
+          "min": 3.47932,
           "central": 3.57,
-          "max": 3.71021
+          "max": 3.71356
         },
         {
           "timestart": "2026-12-10T05:00:00",
-          "min": 3.47745,
+          "min": 3.47932,
           "central": 3.57,
-          "max": 3.71021
+          "max": 3.71356
         },
         {
           "timestart": "2026-12-10T06:00:00",
-          "min": 3.47745,
+          "min": 3.47932,
           "central": 3.57,
-          "max": 3.71021
+          "max": 3.71356
         },
         {
           "timestart": "2026-12-10T07:00:00",
-          "min": 3.47745,
-          "central": 3.57,
-          "max": 3.71021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-10T08:00:00",
-          "min": 3.47745,
-          "central": 3.57,
-          "max": 3.71021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-10T09:00:00",
-          "min": 3.48745,
-          "central": 3.58,
-          "max": 3.72021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-10T10:00:00",
-          "min": 3.48745,
-          "central": 3.58,
-          "max": 3.72021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-10T11:00:00",
-          "min": 3.48745,
-          "central": 3.58,
-          "max": 3.72021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-10T12:00:00",
-          "min": 3.48745,
-          "central": 3.58,
-          "max": 3.72021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-10T13:00:00",
-          "min": 3.48745,
-          "central": 3.58,
-          "max": 3.72021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-10T14:00:00",
-          "min": 3.48745,
-          "central": 3.58,
-          "max": 3.72021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-10T15:00:00",
-          "min": 3.48745,
-          "central": 3.58,
-          "max": 3.72021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-10T16:00:00",
-          "min": 3.48745,
-          "central": 3.58,
-          "max": 3.72021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-10T17:00:00",
-          "min": 3.48745,
-          "central": 3.58,
-          "max": 3.72021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-10T18:00:00",
-          "min": 3.48745,
-          "central": 3.58,
-          "max": 3.72021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-10T19:00:00",
-          "min": 3.48745,
-          "central": 3.58,
-          "max": 3.72021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-10T20:00:00",
-          "min": 3.48745,
-          "central": 3.58,
-          "max": 3.72021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-10T21:00:00",
-          "min": 3.48745,
-          "central": 3.58,
-          "max": 3.72021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-10T22:00:00",
-          "min": 3.48745,
-          "central": 3.58,
-          "max": 3.72021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-10T23:00:00",
-          "min": 3.48745,
-          "central": 3.58,
-          "max": 3.72021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-11T00:00:00",
-          "min": 3.48745,
-          "central": 3.58,
-          "max": 3.72021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-11T01:00:00",
-          "min": 3.48745,
-          "central": 3.58,
-          "max": 3.72021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-11T02:00:00",
-          "min": 3.49745,
-          "central": 3.59,
-          "max": 3.73021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-11T03:00:00",
-          "min": 3.49745,
-          "central": 3.59,
-          "max": 3.73021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-11T04:00:00",
-          "min": 3.49745,
-          "central": 3.59,
-          "max": 3.73021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-11T05:00:00",
-          "min": 3.49745,
-          "central": 3.59,
-          "max": 3.73021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-11T06:00:00",
-          "min": 3.49745,
-          "central": 3.59,
-          "max": 3.73021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-11T07:00:00",
-          "min": 3.49745,
-          "central": 3.59,
-          "max": 3.73021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-11T08:00:00",
-          "min": 3.49745,
-          "central": 3.59,
-          "max": 3.73021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-11T09:00:00",
-          "min": 3.49745,
-          "central": 3.59,
-          "max": 3.73021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-11T10:00:00",
-          "min": 3.49745,
-          "central": 3.59,
-          "max": 3.73021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-11T11:00:00",
-          "min": 3.49745,
-          "central": 3.59,
-          "max": 3.73021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-11T12:00:00",
-          "min": 3.49745,
-          "central": 3.59,
-          "max": 3.73021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-11T13:00:00",
-          "min": 3.49745,
-          "central": 3.59,
-          "max": 3.73021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-11T14:00:00",
-          "min": 3.49745,
-          "central": 3.59,
-          "max": 3.73021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-11T15:00:00",
-          "min": 3.50745,
-          "central": 3.6,
-          "max": 3.74021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-11T16:00:00",
-          "min": 3.50745,
-          "central": 3.6,
-          "max": 3.74021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-11T17:00:00",
-          "min": 3.50745,
-          "central": 3.6,
-          "max": 3.74021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-11T18:00:00",
-          "min": 3.50745,
-          "central": 3.6,
-          "max": 3.74021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-11T19:00:00",
-          "min": 3.50745,
-          "central": 3.6,
-          "max": 3.74021
+          "min": 3.46932,
+          "central": 3.56,
+          "max": 3.70356
         },
         {
           "timestart": "2026-12-11T20:00:00",
-          "min": 3.50745,
-          "central": 3.6,
-          "max": 3.74021
+          "min": 3.47932,
+          "central": 3.57,
+          "max": 3.71356
         },
         {
           "timestart": "2026-12-11T21:00:00",
-          "min": 3.50745,
-          "central": 3.6,
-          "max": 3.74021
+          "min": 3.47932,
+          "central": 3.57,
+          "max": 3.71356
         },
         {
           "timestart": "2026-12-11T22:00:00",
-          "min": 3.50745,
-          "central": 3.6,
-          "max": 3.74021
+          "min": 3.47932,
+          "central": 3.57,
+          "max": 3.71356
         },
         {
           "timestart": "2026-12-11T23:00:00",
-          "min": 3.50745,
-          "central": 3.6,
-          "max": 3.74021
+          "min": 3.47932,
+          "central": 3.57,
+          "max": 3.71356
         },
         {
           "timestart": "2026-12-12T00:00:00",
-          "min": 3.50745,
-          "central": 3.6,
-          "max": 3.74021
+          "min": 3.47932,
+          "central": 3.57,
+          "max": 3.71356
         },
         {
           "timestart": "2026-12-12T01:00:00",
-          "min": 3.50745,
-          "central": 3.6,
-          "max": 3.74021
+          "min": 3.47932,
+          "central": 3.57,
+          "max": 3.71356
         },
         {
           "timestart": "2026-12-12T02:00:00",
-          "min": 3.50745,
-          "central": 3.6,
-          "max": 3.74021
+          "min": 3.47932,
+          "central": 3.57,
+          "max": 3.71356
         },
         {
           "timestart": "2026-12-12T03:00:00",
-          "min": 3.51745,
-          "central": 3.61,
-          "max": 3.75021
+          "min": 3.47932,
+          "central": 3.57,
+          "max": 3.71356
         },
         {
           "timestart": "2026-12-12T04:00:00",
-          "min": 3.51745,
-          "central": 3.61,
-          "max": 3.75021
+          "min": 3.47932,
+          "central": 3.57,
+          "max": 3.71356
         },
         {
           "timestart": "2026-12-12T05:00:00",
-          "min": 3.51745,
-          "central": 3.61,
-          "max": 3.75021
+          "min": 3.47932,
+          "central": 3.57,
+          "max": 3.71356
         },
         {
           "timestart": "2026-12-12T06:00:00",
-          "min": 3.51745,
-          "central": 3.61,
-          "max": 3.75021
+          "min": 3.47932,
+          "central": 3.57,
+          "max": 3.71356
         },
         {
           "timestart": "2026-12-12T07:00:00",
-          "min": 3.51745,
-          "central": 3.61,
-          "max": 3.75021
+          "min": 3.47932,
+          "central": 3.57,
+          "max": 3.71356
         },
         {
           "timestart": "2026-12-12T08:00:00",
-          "min": 3.51745,
-          "central": 3.61,
-          "max": 3.75021
+          "min": 3.47932,
+          "central": 3.57,
+          "max": 3.71356
         },
         {
           "timestart": "2026-12-12T09:00:00",
-          "min": 3.51745,
-          "central": 3.61,
-          "max": 3.75021
+          "min": 3.47932,
+          "central": 3.57,
+          "max": 3.71356
         },
         {
           "timestart": "2026-12-12T10:00:00",
-          "min": 3.51745,
-          "central": 3.61,
-          "max": 3.75021
+          "min": 3.47932,
+          "central": 3.57,
+          "max": 3.71356
         },
         {
           "timestart": "2026-12-12T11:00:00",
-          "min": 3.51745,
-          "central": 3.61,
-          "max": 3.75021
+          "min": 3.47932,
+          "central": 3.57,
+          "max": 3.71356
         },
         {
           "timestart": "2026-12-12T12:00:00",
-          "min": 3.51745,
-          "central": 3.61,
-          "max": 3.75021
+          "min": 3.47932,
+          "central": 3.57,
+          "max": 3.71356
         },
         {
           "timestart": "2026-12-12T13:00:00",
-          "min": 3.51745,
-          "central": 3.61,
-          "max": 3.75021
+          "min": 3.47932,
+          "central": 3.57,
+          "max": 3.71356
         },
         {
           "timestart": "2026-12-12T14:00:00",
-          "min": 3.51745,
-          "central": 3.61,
-          "max": 3.75021
+          "min": 3.47932,
+          "central": 3.57,
+          "max": 3.71356
         },
         {
           "timestart": "2026-12-12T15:00:00",
-          "min": 3.51745,
-          "central": 3.61,
-          "max": 3.75021
+          "min": 3.47932,
+          "central": 3.57,
+          "max": 3.71356
         },
         {
           "timestart": "2026-12-12T16:00:00",
-          "min": 3.51745,
-          "central": 3.61,
-          "max": 3.75021
+          "min": 3.47932,
+          "central": 3.57,
+          "max": 3.71356
         },
         {
           "timestart": "2026-12-12T17:00:00",
-          "min": 3.51745,
-          "central": 3.61,
-          "max": 3.75021
+          "min": 3.48932,
+          "central": 3.58,
+          "max": 3.72356
         },
         {
           "timestart": "2026-12-12T18:00:00",
-          "min": 3.51745,
-          "central": 3.61,
-          "max": 3.75021
+          "min": 3.48932,
+          "central": 3.58,
+          "max": 3.72356
         },
         {
           "timestart": "2026-12-12T19:00:00",
-          "min": 3.51745,
-          "central": 3.61,
-          "max": 3.75021
+          "min": 3.48932,
+          "central": 3.58,
+          "max": 3.72356
         },
         {
           "timestart": "2026-12-12T20:00:00",
-          "min": 3.51745,
-          "central": 3.61,
-          "max": 3.75021
+          "min": 3.48932,
+          "central": 3.58,
+          "max": 3.72356
         },
         {
           "timestart": "2026-12-12T21:00:00",
-          "min": 3.51745,
-          "central": 3.61,
-          "max": 3.75021
+          "min": 3.48932,
+          "central": 3.58,
+          "max": 3.72356
         }
       ]
     },
     "ramallo": {
       "sitecode": 37,
       "modelo": "288_ajuste_salidas",
-      "corrida_forecastdate": "2026-12-09T06:25:15.142",
-      "corid": 1259360,
-      "n_puntos": 94,
+      "corrida_forecastdate": "2026-12-09T21:25:03.63",
+      "corid": 1259671,
+      "n_puntos": 70,
       "serie": [
         {
-          "timestart": "2026-12-09T00:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
-        },
-        {
-          "timestart": "2026-12-09T01:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
-        },
-        {
-          "timestart": "2026-12-09T02:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
-        },
-        {
-          "timestart": "2026-12-09T03:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
-        },
-        {
-          "timestart": "2026-12-09T04:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
-        },
-        {
-          "timestart": "2026-12-09T05:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
-        },
-        {
-          "timestart": "2026-12-09T06:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
-        },
-        {
-          "timestart": "2026-12-09T07:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
-        },
-        {
-          "timestart": "2026-12-09T08:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
-        },
-        {
-          "timestart": "2026-12-09T09:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
-        },
-        {
-          "timestart": "2026-12-09T10:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
-        },
-        {
-          "timestart": "2026-12-09T11:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
-        },
-        {
-          "timestart": "2026-12-09T12:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
-        },
-        {
-          "timestart": "2026-12-09T13:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
-        },
-        {
-          "timestart": "2026-12-09T14:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
-        },
-        {
-          "timestart": "2026-12-09T15:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
-        },
-        {
-          "timestart": "2026-12-09T16:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
-        },
-        {
-          "timestart": "2026-12-09T17:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
-        },
-        {
-          "timestart": "2026-12-09T18:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
-        },
-        {
-          "timestart": "2026-12-09T19:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
-        },
-        {
-          "timestart": "2026-12-09T20:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
-        },
-        {
-          "timestart": "2026-12-09T21:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
-        },
-        {
-          "timestart": "2026-12-09T22:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
-        },
-        {
-          "timestart": "2026-12-09T23:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
-        },
-        {
           "timestart": "2026-12-10T00:00:00",
-          "min": 2.92441,
+          "min": 2.9384,
           "central": 3.15,
-          "max": 3.31311
+          "max": 3.37668
         },
         {
           "timestart": "2026-12-10T01:00:00",
-          "min": 2.92441,
+          "min": 2.9384,
           "central": 3.15,
-          "max": 3.31311
+          "max": 3.37668
         },
         {
           "timestart": "2026-12-10T02:00:00",
-          "min": 2.92441,
+          "min": 2.9384,
           "central": 3.15,
-          "max": 3.31311
+          "max": 3.37668
         },
         {
           "timestart": "2026-12-10T03:00:00",
-          "min": 2.92441,
+          "min": 2.9384,
           "central": 3.15,
-          "max": 3.31311
+          "max": 3.37668
         },
         {
           "timestart": "2026-12-10T04:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-10T05:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-10T06:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-10T07:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-10T08:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-10T09:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-10T10:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-10T11:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-10T12:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-10T13:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-10T14:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-10T15:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-10T16:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-10T17:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-10T18:00:00",
-          "min": 2.92441,
-          "central": 3.15,
-          "max": 3.31311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-10T19:00:00",
-          "min": 2.93441,
-          "central": 3.16,
-          "max": 3.32311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-10T20:00:00",
-          "min": 2.93441,
-          "central": 3.16,
-          "max": 3.32311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-10T21:00:00",
-          "min": 2.93441,
-          "central": 3.16,
-          "max": 3.32311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-10T22:00:00",
-          "min": 2.93441,
-          "central": 3.16,
-          "max": 3.32311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-10T23:00:00",
-          "min": 2.93441,
-          "central": 3.16,
-          "max": 3.32311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-11T00:00:00",
-          "min": 2.93441,
-          "central": 3.16,
-          "max": 3.32311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-11T01:00:00",
-          "min": 2.93441,
-          "central": 3.16,
-          "max": 3.32311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-11T02:00:00",
-          "min": 2.93441,
-          "central": 3.16,
-          "max": 3.32311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-11T03:00:00",
-          "min": 2.93441,
-          "central": 3.16,
-          "max": 3.32311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-11T04:00:00",
-          "min": 2.93441,
-          "central": 3.16,
-          "max": 3.32311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-11T05:00:00",
-          "min": 2.93441,
-          "central": 3.16,
-          "max": 3.32311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-11T06:00:00",
-          "min": 2.94441,
-          "central": 3.17,
-          "max": 3.33311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-11T07:00:00",
-          "min": 2.94441,
-          "central": 3.17,
-          "max": 3.33311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-11T08:00:00",
-          "min": 2.94441,
-          "central": 3.17,
-          "max": 3.33311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-11T09:00:00",
-          "min": 2.94441,
-          "central": 3.17,
-          "max": 3.33311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-11T10:00:00",
-          "min": 2.94441,
-          "central": 3.17,
-          "max": 3.33311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-11T11:00:00",
-          "min": 2.94441,
-          "central": 3.17,
-          "max": 3.33311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-11T12:00:00",
-          "min": 2.94441,
-          "central": 3.17,
-          "max": 3.33311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-11T13:00:00",
-          "min": 2.94441,
-          "central": 3.17,
-          "max": 3.33311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-11T14:00:00",
-          "min": 2.94441,
-          "central": 3.17,
-          "max": 3.33311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-11T15:00:00",
-          "min": 2.94441,
-          "central": 3.17,
-          "max": 3.33311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-11T16:00:00",
-          "min": 2.95441,
-          "central": 3.18,
-          "max": 3.34311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-11T17:00:00",
-          "min": 2.95441,
-          "central": 3.18,
-          "max": 3.34311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-11T18:00:00",
-          "min": 2.95441,
-          "central": 3.18,
-          "max": 3.34311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-11T19:00:00",
-          "min": 2.95441,
-          "central": 3.18,
-          "max": 3.34311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-11T20:00:00",
-          "min": 2.95441,
-          "central": 3.18,
-          "max": 3.34311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-11T21:00:00",
-          "min": 2.95441,
-          "central": 3.18,
-          "max": 3.34311
+          "min": 2.9284,
+          "central": 3.14,
+          "max": 3.36668
         },
         {
           "timestart": "2026-12-11T22:00:00",
-          "min": 2.95441,
-          "central": 3.18,
-          "max": 3.34311
+          "min": 2.9384,
+          "central": 3.15,
+          "max": 3.37668
         },
         {
           "timestart": "2026-12-11T23:00:00",
-          "min": 2.95441,
-          "central": 3.18,
-          "max": 3.34311
+          "min": 2.9384,
+          "central": 3.15,
+          "max": 3.37668
         },
         {
           "timestart": "2026-12-12T00:00:00",
-          "min": 2.96441,
-          "central": 3.19,
-          "max": 3.35311
+          "min": 2.9384,
+          "central": 3.15,
+          "max": 3.37668
         },
         {
           "timestart": "2026-12-12T01:00:00",
-          "min": 2.96441,
-          "central": 3.19,
-          "max": 3.35311
+          "min": 2.9384,
+          "central": 3.15,
+          "max": 3.37668
         },
         {
           "timestart": "2026-12-12T02:00:00",
-          "min": 2.96441,
-          "central": 3.19,
-          "max": 3.35311
+          "min": 2.9384,
+          "central": 3.15,
+          "max": 3.37668
         },
         {
           "timestart": "2026-12-12T03:00:00",
-          "min": 2.96441,
-          "central": 3.19,
-          "max": 3.35311
+          "min": 2.9384,
+          "central": 3.15,
+          "max": 3.37668
         },
         {
           "timestart": "2026-12-12T04:00:00",
-          "min": 2.96441,
-          "central": 3.19,
-          "max": 3.35311
+          "min": 2.9384,
+          "central": 3.15,
+          "max": 3.37668
         },
         {
           "timestart": "2026-12-12T05:00:00",
-          "min": 2.96441,
-          "central": 3.19,
-          "max": 3.35311
+          "min": 2.9384,
+          "central": 3.15,
+          "max": 3.37668
         },
         {
           "timestart": "2026-12-12T06:00:00",
-          "min": 2.96441,
-          "central": 3.19,
-          "max": 3.35311
+          "min": 2.9384,
+          "central": 3.15,
+          "max": 3.37668
         },
         {
           "timestart": "2026-12-12T07:00:00",
-          "min": 2.96441,
-          "central": 3.19,
-          "max": 3.35311
+          "min": 2.9384,
+          "central": 3.15,
+          "max": 3.37668
         },
         {
           "timestart": "2026-12-12T08:00:00",
-          "min": 2.96441,
-          "central": 3.19,
-          "max": 3.35311
+          "min": 2.9384,
+          "central": 3.15,
+          "max": 3.37668
         },
         {
           "timestart": "2026-12-12T09:00:00",
-          "min": 2.96441,
-          "central": 3.19,
-          "max": 3.35311
+          "min": 2.9384,
+          "central": 3.15,
+          "max": 3.37668
         },
         {
           "timestart": "2026-12-12T10:00:00",
-          "min": 2.96441,
-          "central": 3.19,
-          "max": 3.35311
+          "min": 2.9384,
+          "central": 3.15,
+          "max": 3.37668
         },
         {
           "timestart": "2026-12-12T11:00:00",
-          "min": 2.96441,
-          "central": 3.19,
-          "max": 3.35311
+          "min": 2.9384,
+          "central": 3.15,
+          "max": 3.37668
         },
         {
           "timestart": "2026-12-12T12:00:00",
-          "min": 2.96441,
-          "central": 3.19,
-          "max": 3.35311
+          "min": 2.9384,
+          "central": 3.15,
+          "max": 3.37668
         },
         {
           "timestart": "2026-12-12T13:00:00",
-          "min": 2.96441,
-          "central": 3.19,
-          "max": 3.35311
+          "min": 2.9384,
+          "central": 3.15,
+          "max": 3.37668
         },
         {
           "timestart": "2026-12-12T14:00:00",
-          "min": 2.96441,
-          "central": 3.19,
-          "max": 3.35311
+          "min": 2.9384,
+          "central": 3.15,
+          "max": 3.37668
         },
         {
           "timestart": "2026-12-12T15:00:00",
-          "min": 2.96441,
-          "central": 3.19,
-          "max": 3.35311
+          "min": 2.9384,
+          "central": 3.15,
+          "max": 3.37668
         },
         {
           "timestart": "2026-12-12T16:00:00",
-          "min": 2.96441,
-          "central": 3.19,
-          "max": 3.35311
+          "min": 2.9484,
+          "central": 3.16,
+          "max": 3.38668
         },
         {
           "timestart": "2026-12-12T17:00:00",
-          "min": 2.97441,
-          "central": 3.2,
-          "max": 3.36311
+          "min": 2.9484,
+          "central": 3.16,
+          "max": 3.38668
         },
         {
           "timestart": "2026-12-12T18:00:00",
-          "min": 2.97441,
-          "central": 3.2,
-          "max": 3.36311
+          "min": 2.9484,
+          "central": 3.16,
+          "max": 3.38668
         },
         {
           "timestart": "2026-12-12T19:00:00",
-          "min": 2.97441,
-          "central": 3.2,
-          "max": 3.36311
+          "min": 2.9484,
+          "central": 3.16,
+          "max": 3.38668
         },
         {
           "timestart": "2026-12-12T20:00:00",
-          "min": 2.97441,
-          "central": 3.2,
-          "max": 3.36311
+          "min": 2.9484,
+          "central": 3.16,
+          "max": 3.38668
         },
         {
           "timestart": "2026-12-12T21:00:00",
-          "min": 2.97441,
-          "central": 3.2,
-          "max": 3.36311
+          "min": 2.9484,
+          "central": 3.16,
+          "max": 3.38668
         }
       ]
     },
     "campana": {
       "sitecode": 41,
       "modelo": "288_ajuste_salidas",
-      "corrida_forecastdate": "2026-12-09T06:25:15.142",
-      "corid": 1259360,
-      "n_puntos": 94,
+      "corrida_forecastdate": "2026-12-09T21:25:03.63",
+      "corid": 1259671,
+      "n_puntos": 70,
       "serie": [
         {
-          "timestart": "2026-12-09T00:00:00",
-          "min": 1.00421,
-          "central": 1.19,
-          "max": 1.53081
-        },
-        {
-          "timestart": "2026-12-09T01:00:00",
-          "min": 0.98421,
-          "central": 1.17,
-          "max": 1.51081
-        },
-        {
-          "timestart": "2026-12-09T02:00:00",
-          "min": 0.95421,
-          "central": 1.14,
-          "max": 1.48081
-        },
-        {
-          "timestart": "2026-12-09T03:00:00",
-          "min": 0.92421,
-          "central": 1.11,
-          "max": 1.45081
-        },
-        {
-          "timestart": "2026-12-09T04:00:00",
-          "min": 0.89421,
-          "central": 1.08,
-          "max": 1.42081
-        },
-        {
-          "timestart": "2026-12-09T05:00:00",
-          "min": 0.88421,
-          "central": 1.07,
-          "max": 1.41081
-        },
-        {
-          "timestart": "2026-12-09T06:00:00",
-          "min": 0.89421,
-          "central": 1.08,
-          "max": 1.42081
-        },
-        {
-          "timestart": "2026-12-09T07:00:00",
-          "min": 0.91421,
-          "central": 1.1,
-          "max": 1.44081
-        },
-        {
-          "timestart": "2026-12-09T08:00:00",
-          "min": 0.94421,
-          "central": 1.13,
-          "max": 1.47081
-        },
-        {
-          "timestart": "2026-12-09T09:00:00",
-          "min": 1.00421,
-          "central": 1.19,
-          "max": 1.53081
-        },
-        {
-          "timestart": "2026-12-09T10:00:00",
-          "min": 1.04421,
-          "central": 1.23,
-          "max": 1.57081
-        },
-        {
-          "timestart": "2026-12-09T11:00:00",
-          "min": 1.05421,
-          "central": 1.24,
-          "max": 1.58081
-        },
-        {
-          "timestart": "2026-12-09T12:00:00",
-          "min": 1.05421,
-          "central": 1.24,
-          "max": 1.58081
-        },
-        {
-          "timestart": "2026-12-09T13:00:00",
-          "min": 1.02421,
-          "central": 1.21,
-          "max": 1.55081
-        },
-        {
-          "timestart": "2026-12-09T14:00:00",
-          "min": 0.98421,
-          "central": 1.17,
-          "max": 1.51081
-        },
-        {
-          "timestart": "2026-12-09T15:00:00",
-          "min": 0.94421,
-          "central": 1.13,
-          "max": 1.47081
-        },
-        {
-          "timestart": "2026-12-09T16:00:00",
-          "min": 0.91421,
-          "central": 1.1,
-          "max": 1.44081
-        },
-        {
-          "timestart": "2026-12-09T17:00:00",
-          "min": 0.88421,
-          "central": 1.07,
-          "max": 1.41081
-        },
-        {
-          "timestart": "2026-12-09T18:00:00",
-          "min": 0.87421,
-          "central": 1.06,
-          "max": 1.40081
-        },
-        {
-          "timestart": "2026-12-09T19:00:00",
-          "min": 0.87421,
-          "central": 1.06,
-          "max": 1.40081
-        },
-        {
-          "timestart": "2026-12-09T20:00:00",
-          "min": 0.90421,
-          "central": 1.09,
-          "max": 1.43081
-        },
-        {
-          "timestart": "2026-12-09T21:00:00",
-          "min": 0.94421,
-          "central": 1.13,
-          "max": 1.47081
-        },
-        {
-          "timestart": "2026-12-09T22:00:00",
-          "min": 0.98421,
-          "central": 1.17,
-          "max": 1.51081
-        },
-        {
-          "timestart": "2026-12-09T23:00:00",
-          "min": 1.03421,
-          "central": 1.22,
-          "max": 1.56081
-        },
-        {
           "timestart": "2026-12-10T00:00:00",
-          "min": 1.08421,
-          "central": 1.27,
-          "max": 1.61081
+          "min": 1.02493,
+          "central": 1.22,
+          "max": 1.55781
         },
         {
           "timestart": "2026-12-10T01:00:00",
-          "min": 1.12421,
-          "central": 1.31,
-          "max": 1.65081
+          "min": 1.05493,
+          "central": 1.25,
+          "max": 1.58781
         },
         {
           "timestart": "2026-12-10T02:00:00",
-          "min": 1.15421,
-          "central": 1.34,
-          "max": 1.68081
+          "min": 1.06493,
+          "central": 1.26,
+          "max": 1.59781
         },
         {
           "timestart": "2026-12-10T03:00:00",
-          "min": 1.16421,
-          "central": 1.35,
-          "max": 1.69081
+          "min": 1.06493,
+          "central": 1.26,
+          "max": 1.59781
         },
         {
           "timestart": "2026-12-10T04:00:00",
-          "min": 1.16421,
-          "central": 1.35,
-          "max": 1.69081
+          "min": 1.04493,
+          "central": 1.24,
+          "max": 1.57781
         },
         {
           "timestart": "2026-12-10T05:00:00",
-          "min": 1.16421,
-          "central": 1.35,
-          "max": 1.69081
+          "min": 1.01493,
+          "central": 1.21,
+          "max": 1.54781
         },
         {
           "timestart": "2026-12-10T06:00:00",
-          "min": 1.15421,
-          "central": 1.34,
-          "max": 1.68081
+          "min": 0.984932,
+          "central": 1.18,
+          "max": 1.51781
         },
         {
           "timestart": "2026-12-10T07:00:00",
-          "min": 1.16421,
-          "central": 1.35,
-          "max": 1.69081
+          "min": 0.944932,
+          "central": 1.14,
+          "max": 1.47781
         },
         {
           "timestart": "2026-12-10T08:00:00",
-          "min": 1.18421,
-          "central": 1.37,
-          "max": 1.71081
+          "min": 0.924932,
+          "central": 1.12,
+          "max": 1.45781
         },
         {
           "timestart": "2026-12-10T09:00:00",
-          "min": 1.20421,
-          "central": 1.39,
-          "max": 1.73081
+          "min": 0.904932,
+          "central": 1.1,
+          "max": 1.43781
         },
         {
           "timestart": "2026-12-10T10:00:00",
-          "min": 1.21421,
-          "central": 1.4,
-          "max": 1.74081
+          "min": 0.884932,
+          "central": 1.08,
+          "max": 1.41781
         },
         {
           "timestart": "2026-12-10T11:00:00",
-          "min": 1.22421,
-          "central": 1.41,
-          "max": 1.75081
+          "min": 0.864932,
+          "central": 1.06,
+          "max": 1.39781
         },
         {
           "timestart": "2026-12-10T12:00:00",
-          "min": 1.21421,
-          "central": 1.4,
-          "max": 1.74081
+          "min": 0.834932,
+          "central": 1.03,
+          "max": 1.36781
         },
         {
           "timestart": "2026-12-10T13:00:00",
-          "min": 1.21421,
-          "central": 1.4,
-          "max": 1.74081
+          "min": 0.794932,
+          "central": 0.99,
+          "max": 1.32781
         },
         {
           "timestart": "2026-12-10T14:00:00",
-          "min": 1.20421,
-          "central": 1.39,
-          "max": 1.73081
+          "min": 0.744932,
+          "central": 0.94,
+          "max": 1.27781
         },
         {
           "timestart": "2026-12-10T15:00:00",
-          "min": 1.19421,
-          "central": 1.38,
-          "max": 1.72081
+          "min": 0.714932,
+          "central": 0.91,
+          "max": 1.24781
         },
         {
           "timestart": "2026-12-10T16:00:00",
-          "min": 1.19421,
-          "central": 1.38,
-          "max": 1.72081
+          "min": 0.704932,
+          "central": 0.9,
+          "max": 1.23781
         },
         {
           "timestart": "2026-12-10T17:00:00",
-          "min": 1.20421,
-          "central": 1.39,
-          "max": 1.73081
+          "min": 0.714932,
+          "central": 0.91,
+          "max": 1.24781
         },
         {
           "timestart": "2026-12-10T18:00:00",
-          "min": 1.21421,
-          "central": 1.4,
-          "max": 1.74081
+          "min": 0.744932,
+          "central": 0.94,
+          "max": 1.27781
         },
         {
           "timestart": "2026-12-10T19:00:00",
-          "min": 1.24421,
-          "central": 1.43,
-          "max": 1.77081
+          "min": 0.774932,
+          "central": 0.97,
+          "max": 1.30781
         },
         {
           "timestart": "2026-12-10T20:00:00",
-          "min": 1.29421,
-          "central": 1.48,
-          "max": 1.82081
+          "min": 0.834932,
+          "central": 1.03,
+          "max": 1.36781
         },
         {
           "timestart": "2026-12-10T21:00:00",
-          "min": 1.34421,
-          "central": 1.53,
-          "max": 1.87081
+          "min": 0.894932,
+          "central": 1.09,
+          "max": 1.42781
         },
         {
           "timestart": "2026-12-10T22:00:00",
-          "min": 1.39421,
-          "central": 1.58,
-          "max": 1.92081
+          "min": 0.964932,
+          "central": 1.16,
+          "max": 1.49781
         },
         {
           "timestart": "2026-12-10T23:00:00",
-          "min": 1.44421,
-          "central": 1.63,
-          "max": 1.97081
+          "min": 1.04493,
+          "central": 1.24,
+          "max": 1.57781
         },
         {
           "timestart": "2026-12-11T00:00:00",
-          "min": 1.48421,
-          "central": 1.67,
-          "max": 2.01081
+          "min": 1.11493,
+          "central": 1.31,
+          "max": 1.64781
         },
         {
           "timestart": "2026-12-11T01:00:00",
-          "min": 1.51421,
-          "central": 1.7,
-          "max": 2.04081
+          "min": 1.19493,
+          "central": 1.39,
+          "max": 1.72781
         },
         {
           "timestart": "2026-12-11T02:00:00",
-          "min": 1.53421,
-          "central": 1.72,
-          "max": 2.06081
+          "min": 1.26493,
+          "central": 1.46,
+          "max": 1.79781
         },
         {
           "timestart": "2026-12-11T03:00:00",
-          "min": 1.54421,
-          "central": 1.73,
-          "max": 2.07081
+          "min": 1.30493,
+          "central": 1.5,
+          "max": 1.83781
         },
         {
           "timestart": "2026-12-11T04:00:00",
-          "min": 1.54421,
-          "central": 1.73,
-          "max": 2.07081
+          "min": 1.33493,
+          "central": 1.53,
+          "max": 1.86781
         },
         {
           "timestart": "2026-12-11T05:00:00",
-          "min": 1.54421,
-          "central": 1.73,
-          "max": 2.07081
+          "min": 1.34493,
+          "central": 1.54,
+          "max": 1.87781
         },
         {
           "timestart": "2026-12-11T06:00:00",
-          "min": 1.54421,
-          "central": 1.73,
-          "max": 2.07081
+          "min": 1.35493,
+          "central": 1.55,
+          "max": 1.88781
         },
         {
           "timestart": "2026-12-11T07:00:00",
-          "min": 1.53421,
-          "central": 1.72,
-          "max": 2.06081
+          "min": 1.35493,
+          "central": 1.55,
+          "max": 1.88781
         },
         {
           "timestart": "2026-12-11T08:00:00",
-          "min": 1.52421,
-          "central": 1.71,
-          "max": 2.05081
+          "min": 1.35493,
+          "central": 1.55,
+          "max": 1.88781
         },
         {
           "timestart": "2026-12-11T09:00:00",
-          "min": 1.52421,
-          "central": 1.71,
-          "max": 2.05081
+          "min": 1.36493,
+          "central": 1.56,
+          "max": 1.89781
         },
         {
           "timestart": "2026-12-11T10:00:00",
-          "min": 1.51421,
-          "central": 1.7,
-          "max": 2.04081
+          "min": 1.36493,
+          "central": 1.56,
+          "max": 1.89781
         },
         {
           "timestart": "2026-12-11T11:00:00",
-          "min": 1.51421,
-          "central": 1.7,
-          "max": 2.04081
+          "min": 1.35493,
+          "central": 1.55,
+          "max": 1.88781
         },
         {
           "timestart": "2026-12-11T12:00:00",
-          "min": 1.50421,
-          "central": 1.69,
-          "max": 2.03081
+          "min": 1.32493,
+          "central": 1.52,
+          "max": 1.85781
         },
         {
           "timestart": "2026-12-11T13:00:00",
-          "min": 1.49421,
-          "central": 1.68,
-          "max": 2.02081
+          "min": 1.29493,
+          "central": 1.49,
+          "max": 1.82781
         },
         {
           "timestart": "2026-12-11T14:00:00",
-          "min": 1.47421,
-          "central": 1.66,
-          "max": 2.00081
+          "min": 1.25493,
+          "central": 1.45,
+          "max": 1.78781
         },
         {
           "timestart": "2026-12-11T15:00:00",
-          "min": 1.43421,
-          "central": 1.62,
-          "max": 1.96081
+          "min": 1.20493,
+          "central": 1.4,
+          "max": 1.73781
         },
         {
           "timestart": "2026-12-11T16:00:00",
-          "min": 1.39421,
-          "central": 1.58,
-          "max": 1.92081
+          "min": 1.15493,
+          "central": 1.35,
+          "max": 1.68781
         },
         {
           "timestart": "2026-12-11T17:00:00",
-          "min": 1.35421,
-          "central": 1.54,
-          "max": 1.88081
+          "min": 1.10493,
+          "central": 1.3,
+          "max": 1.63781
         },
         {
           "timestart": "2026-12-11T18:00:00",
-          "min": 1.30421,
-          "central": 1.49,
-          "max": 1.83081
+          "min": 1.07493,
+          "central": 1.27,
+          "max": 1.60781
         },
         {
           "timestart": "2026-12-11T19:00:00",
-          "min": 1.26421,
-          "central": 1.45,
-          "max": 1.79081
+          "min": 1.04493,
+          "central": 1.24,
+          "max": 1.57781
         },
         {
           "timestart": "2026-12-11T20:00:00",
-          "min": 1.23421,
-          "central": 1.42,
-          "max": 1.76081
+          "min": 1.03493,
+          "central": 1.23,
+          "max": 1.56781
         },
         {
           "timestart": "2026-12-11T21:00:00",
-          "min": 1.22421,
-          "central": 1.41,
-          "max": 1.75081
+          "min": 1.04493,
+          "central": 1.24,
+          "max": 1.57781
         },
         {
           "timestart": "2026-12-11T22:00:00",
-          "min": 1.23421,
-          "central": 1.42,
-          "max": 1.76081
+          "min": 1.08493,
+          "central": 1.28,
+          "max": 1.61781
         },
         {
           "timestart": "2026-12-11T23:00:00",
-          "min": 1.25421,
-          "central": 1.44,
-          "max": 1.78081
+          "min": 1.13493,
+          "central": 1.33,
+          "max": 1.66781
         },
         {
           "timestart": "2026-12-12T00:00:00",
-          "min": 1.28421,
-          "central": 1.47,
-          "max": 1.81081
+          "min": 1.17493,
+          "central": 1.37,
+          "max": 1.70781
         },
         {
           "timestart": "2026-12-12T01:00:00",
-          "min": 1.30421,
-          "central": 1.49,
-          "max": 1.83081
+          "min": 1.20493,
+          "central": 1.4,
+          "max": 1.73781
         },
         {
           "timestart": "2026-12-12T02:00:00",
-          "min": 1.32421,
-          "central": 1.51,
-          "max": 1.85081
+          "min": 1.22493,
+          "central": 1.42,
+          "max": 1.75781
         },
         {
           "timestart": "2026-12-12T03:00:00",
-          "min": 1.33421,
-          "central": 1.52,
-          "max": 1.86081
+          "min": 1.23493,
+          "central": 1.43,
+          "max": 1.76781
         },
         {
           "timestart": "2026-12-12T04:00:00",
-          "min": 1.32421,
-          "central": 1.51,
-          "max": 1.85081
+          "min": 1.23493,
+          "central": 1.43,
+          "max": 1.76781
         },
         {
           "timestart": "2026-12-12T05:00:00",
-          "min": 1.31421,
-          "central": 1.5,
-          "max": 1.84081
+          "min": 1.22493,
+          "central": 1.42,
+          "max": 1.75781
         },
         {
           "timestart": "2026-12-12T06:00:00",
-          "min": 1.30421,
-          "central": 1.49,
-          "max": 1.83081
+          "min": 1.20493,
+          "central": 1.4,
+          "max": 1.73781
         },
         {
           "timestart": "2026-12-12T07:00:00",
-          "min": 1.27421,
-          "central": 1.46,
-          "max": 1.80081
+          "min": 1.18493,
+          "central": 1.38,
+          "max": 1.71781
         },
         {
           "timestart": "2026-12-12T08:00:00",
-          "min": 1.25421,
-          "central": 1.44,
-          "max": 1.78081
+          "min": 1.15493,
+          "central": 1.35,
+          "max": 1.68781
         },
         {
           "timestart": "2026-12-12T09:00:00",
-          "min": 1.23421,
-          "central": 1.42,
-          "max": 1.76081
+          "min": 1.12493,
+          "central": 1.32,
+          "max": 1.65781
         },
         {
           "timestart": "2026-12-12T10:00:00",
-          "min": 1.21421,
-          "central": 1.4,
-          "max": 1.74081
+          "min": 1.10493,
+          "central": 1.3,
+          "max": 1.63781
         },
         {
           "timestart": "2026-12-12T11:00:00",
-          "min": 1.20421,
-          "central": 1.39,
-          "max": 1.73081
+          "min": 1.09493,
+          "central": 1.29,
+          "max": 1.62781
         },
         {
           "timestart": "2026-12-12T12:00:00",
-          "min": 1.19421,
-          "central": 1.38,
-          "max": 1.72081
+          "min": 1.07493,
+          "central": 1.27,
+          "max": 1.60781
         },
         {
           "timestart": "2026-12-12T13:00:00",
-          "min": 1.17421,
-          "central": 1.36,
-          "max": 1.70081
+          "min": 1.05493,
+          "central": 1.25,
+          "max": 1.58781
         },
         {
           "timestart": "2026-12-12T14:00:00",
-          "min": 1.15421,
-          "central": 1.34,
-          "max": 1.68081
+          "min": 1.03493,
+          "central": 1.23,
+          "max": 1.56781
         },
         {
           "timestart": "2026-12-12T15:00:00",
-          "min": 1.12421,
-          "central": 1.31,
-          "max": 1.65081
+          "min": 1.00493,
+          "central": 1.2,
+          "max": 1.53781
         },
         {
           "timestart": "2026-12-12T16:00:00",
-          "min": 1.09421,
-          "central": 1.28,
-          "max": 1.62081
+          "min": 0.974932,
+          "central": 1.17,
+          "max": 1.50781
         },
         {
           "timestart": "2026-12-12T17:00:00",
-          "min": 1.07421,
-          "central": 1.26,
-          "max": 1.60081
+          "min": 0.944932,
+          "central": 1.14,
+          "max": 1.47781
         },
         {
           "timestart": "2026-12-12T18:00:00",
-          "min": 1.06421,
-          "central": 1.25,
-          "max": 1.59081
+          "min": 0.924932,
+          "central": 1.12,
+          "max": 1.45781
         },
         {
           "timestart": "2026-12-12T19:00:00",
-          "min": 1.06421,
-          "central": 1.25,
-          "max": 1.59081
+          "min": 0.914932,
+          "central": 1.11,
+          "max": 1.44781
         },
         {
           "timestart": "2026-12-12T20:00:00",
-          "min": 1.09421,
-          "central": 1.28,
-          "max": 1.62081
+          "min": 0.924932,
+          "central": 1.12,
+          "max": 1.45781
         },
         {
           "timestart": "2026-12-12T21:00:00",
-          "min": 1.14421,
-          "central": 1.33,
-          "max": 1.67081
+          "min": 0.964932,
+          "central": 1.16,
+          "max": 1.49781
         }
       ]
     },
     "san_fernando": {
       "sitecode": 52,
       "modelo": "marea_rdp_regre",
-      "corrida_forecastdate": "2026-12-08T21:00:00",
-      "corid": 1259354,
-      "n_puntos": 94,
+      "corrida_forecastdate": "2026-12-09T09:00:00",
+      "corid": 1259665,
+      "n_puntos": 82,
       "serie": [
         {
-          "timestart": "2026-12-09T00:00:00",
-          "min": 0.896344,
-          "central": 1.33769,
-          "max": 1.71431
-        },
-        {
-          "timestart": "2026-12-09T01:00:00",
-          "min": 0.78633,
-          "central": 1.22768,
-          "max": 1.60429
-        },
-        {
-          "timestart": "2026-12-09T02:00:00",
-          "min": 0.714775,
-          "central": 1.15612,
-          "max": 1.53274
-        },
-        {
-          "timestart": "2026-12-09T03:00:00",
-          "min": 0.703148,
-          "central": 1.1445,
-          "max": 1.52111
-        },
-        {
-          "timestart": "2026-12-09T04:00:00",
-          "min": 0.771124,
-          "central": 1.21247,
-          "max": 1.58909
-        },
-        {
-          "timestart": "2026-12-09T05:00:00",
-          "min": 0.854306,
-          "central": 1.29566,
-          "max": 1.67227
-        },
-        {
-          "timestart": "2026-12-09T06:00:00",
-          "min": 0.925861,
-          "central": 1.36721,
-          "max": 1.74382
-        },
-        {
-          "timestart": "2026-12-09T07:00:00",
-          "min": 0.964322,
-          "central": 1.40567,
-          "max": 1.78228
-        },
-        {
-          "timestart": "2026-12-09T08:00:00",
-          "min": 0.945538,
-          "central": 1.38689,
-          "max": 1.7635
-        },
-        {
-          "timestart": "2026-12-09T09:00:00",
-          "min": 0.845362,
-          "central": 1.28671,
-          "max": 1.66332
-        },
-        {
-          "timestart": "2026-12-09T10:00:00",
-          "min": 0.687048,
-          "central": 1.1284,
-          "max": 1.50501
-        },
-        {
-          "timestart": "2026-12-09T11:00:00",
-          "min": 0.508163,
-          "central": 0.949512,
-          "max": 1.32612
-        },
-        {
-          "timestart": "2026-12-09T12:00:00",
-          "min": 0.366842,
-          "central": 0.808192,
-          "max": 1.1848
-        },
-        {
-          "timestart": "2026-12-09T13:00:00",
-          "min": 0.265771,
-          "central": 0.707121,
-          "max": 1.08373
-        },
-        {
-          "timestart": "2026-12-09T14:00:00",
-          "min": 0.19064,
-          "central": 0.631989,
-          "max": 1.0086
-        },
-        {
-          "timestart": "2026-12-09T15:00:00",
-          "min": 0.156651,
-          "central": 0.598001,
-          "max": 0.974612
-        },
-        {
-          "timestart": "2026-12-09T16:00:00",
-          "min": 0.210317,
-          "central": 0.651666,
-          "max": 1.02828
-        },
-        {
-          "timestart": "2026-12-09T17:00:00",
-          "min": 0.34001,
-          "central": 0.781359,
-          "max": 1.15797
-        },
-        {
-          "timestart": "2026-12-09T18:00:00",
-          "min": 0.522473,
-          "central": 0.963822,
-          "max": 1.34043
-        },
-        {
-          "timestart": "2026-12-09T19:00:00",
-          "min": 0.71567,
-          "central": 1.15702,
-          "max": 1.53363
-        },
-        {
-          "timestart": "2026-12-09T20:00:00",
-          "min": 0.887401,
-          "central": 1.32875,
-          "max": 1.70536
-        },
-        {
-          "timestart": "2026-12-09T21:00:00",
-          "min": 1.01978,
-          "central": 1.46113,
-          "max": 1.83774
-        },
-        {
-          "timestart": "2026-12-09T22:00:00",
-          "min": 1.14768,
-          "central": 1.58903,
-          "max": 1.96564
-        },
-        {
-          "timestart": "2026-12-09T23:00:00",
-          "min": 1.26306,
-          "central": 1.70441,
-          "max": 2.08102
-        },
-        {
           "timestart": "2026-12-10T00:00:00",
-          "min": 1.26216,
-          "central": 1.70351,
-          "max": 2.08013
+          "min": 1.08559,
+          "central": 1.51686,
+          "max": 1.89034
         },
         {
           "timestart": "2026-12-10T01:00:00",
-          "min": 1.12264,
-          "central": 1.56399,
-          "max": 1.9406
+          "min": 0.927411,
+          "central": 1.35869,
+          "max": 1.73217
         },
         {
           "timestart": "2026-12-10T02:00:00",
-          "min": 0.997415,
-          "central": 1.43876,
-          "max": 1.81538
+          "min": 0.738679,
+          "central": 1.16996,
+          "max": 1.54343
         },
         {
           "timestart": "2026-12-10T03:00:00",
-          "min": 0.959849,
-          "central": 1.4012,
-          "max": 1.77781
+          "min": 0.575111,
+          "central": 1.00639,
+          "max": 1.37987
         },
         {
           "timestart": "2026-12-10T04:00:00",
-          "min": 1.01888,
-          "central": 1.46023,
-          "max": 1.83684
+          "min": 0.472656,
+          "central": 0.903933,
+          "max": 1.27741
         },
         {
           "timestart": "2026-12-10T05:00:00",
-          "min": 1.16199,
-          "central": 1.60334,
-          "max": 1.97995
+          "min": 0.427719,
+          "central": 0.858996,
+          "max": 1.23248
         },
         {
           "timestart": "2026-12-10T06:00:00",
-          "min": 1.28363,
-          "central": 1.72498,
-          "max": 2.10159
+          "min": 0.40615,
+          "central": 0.837427,
+          "max": 1.21091
         },
         {
           "timestart": "2026-12-10T07:00:00",
-          "min": 1.31941,
-          "central": 1.76076,
-          "max": 2.13737
+          "min": 0.40615,
+          "central": 0.837427,
+          "max": 1.21091
         },
         {
           "timestart": "2026-12-10T08:00:00",
-          "min": 1.30689,
-          "central": 1.74824,
-          "max": 2.12485
+          "min": 0.393568,
+          "central": 0.824845,
+          "max": 1.19832
         },
         {
           "timestart": "2026-12-10T09:00:00",
-          "min": 1.26485,
-          "central": 1.7062,
-          "max": 2.08281
+          "min": 0.333353,
+          "central": 0.76463,
+          "max": 1.13811
         },
         {
           "timestart": "2026-12-10T10:00:00",
-          "min": 1.1772,
-          "central": 1.61855,
-          "max": 1.99516
+          "min": 0.200342,
+          "central": 0.631619,
+          "max": 1.0051
         },
         {
           "timestart": "2026-12-10T11:00:00",
-          "min": 1.06003,
-          "central": 1.50138,
-          "max": 1.87799
+          "min": 0.0286849,
+          "central": 0.459962,
+          "max": 0.833441
         },
         {
           "timestart": "2026-12-10T12:00:00",
-          "min": 0.988471,
-          "central": 1.42982,
-          "max": 1.80643
+          "min": -0.0881493,
+          "central": 0.343128,
+          "max": 0.716607
         },
         {
           "timestart": "2026-12-10T13:00:00",
-          "min": 1.01083,
-          "central": 1.45218,
-          "max": 1.82879
+          "min": -0.119605,
+          "central": 0.311673,
+          "max": 0.685152
         },
         {
           "timestart": "2026-12-10T14:00:00",
-          "min": 1.07791,
-          "central": 1.51926,
-          "max": 1.89587
+          "min": -0.0522003,
+          "central": 0.379077,
+          "max": 0.752556
         },
         {
           "timestart": "2026-12-10T15:00:00",
-          "min": 1.17362,
-          "central": 1.61497,
-          "max": 1.99158
+          "min": 0.070925,
+          "central": 0.502202,
+          "max": 0.875681
         },
         {
           "timestart": "2026-12-10T16:00:00",
-          "min": 1.30062,
-          "central": 1.74197,
-          "max": 2.11858
+          "min": 0.216518,
+          "central": 0.647795,
+          "max": 1.02127
         },
         {
           "timestart": "2026-12-10T17:00:00",
-          "min": 1.44285,
-          "central": 1.88419,
-          "max": 2.26081
+          "min": 0.377391,
+          "central": 0.808668,
+          "max": 1.18215
         },
         {
           "timestart": "2026-12-10T18:00:00",
-          "min": 1.59669,
-          "central": 2.03804,
-          "max": 2.41465
+          "min": 0.567921,
+          "central": 0.999198,
+          "max": 1.37268
         },
         {
           "timestart": "2026-12-10T19:00:00",
-          "min": 1.75142,
-          "central": 2.19277,
-          "max": 2.56938
+          "min": 0.795298,
+          "central": 1.22658,
+          "max": 1.60005
         },
         {
           "timestart": "2026-12-10T20:00:00",
-          "min": 1.89989,
-          "central": 2.34124,
-          "max": 2.71785
+          "min": 1.0074,
+          "central": 1.43867,
+          "max": 1.81215
         },
         {
           "timestart": "2026-12-10T21:00:00",
-          "min": 2.00812,
-          "central": 2.44947,
-          "max": 2.82608
+          "min": 1.20602,
+          "central": 1.63729,
+          "max": 2.01077
         },
         {
           "timestart": "2026-12-10T22:00:00",
-          "min": 2.06358,
-          "central": 2.50493,
-          "max": 2.88154
+          "min": 1.36958,
+          "central": 1.80086,
+          "max": 2.17434
         },
         {
           "timestart": "2026-12-10T23:00:00",
-          "min": 2.06894,
-          "central": 2.51029,
-          "max": 2.8869
+          "min": 1.52776,
+          "central": 1.95904,
+          "max": 2.33252
         },
         {
           "timestart": "2026-12-11T00:00:00",
-          "min": 2.03764,
-          "central": 2.47899,
-          "max": 2.8556
+          "min": 1.6401,
+          "central": 2.07138,
+          "max": 2.44486
         },
         {
           "timestart": "2026-12-11T01:00:00",
-          "min": 1.99112,
-          "central": 2.43247,
-          "max": 2.80908
+          "min": 1.66527,
+          "central": 2.09654,
+          "max": 2.47002
         },
         {
           "timestart": "2026-12-11T02:00:00",
-          "min": 1.88022,
-          "central": 2.32157,
-          "max": 2.69818
+          "min": 1.60775,
+          "central": 2.03902,
+          "max": 2.4125
         },
         {
           "timestart": "2026-12-11T03:00:00",
-          "min": 1.72549,
-          "central": 2.16684,
-          "max": 2.54345
+          "min": 1.54214,
+          "central": 1.97341,
+          "max": 2.34689
         },
         {
           "timestart": "2026-12-11T04:00:00",
-          "min": 1.60026,
-          "central": 2.04161,
-          "max": 2.41822
+          "min": 1.50619,
+          "central": 1.93747,
+          "max": 2.31095
         },
         {
           "timestart": "2026-12-11T05:00:00",
-          "min": 1.55554,
-          "central": 1.99689,
-          "max": 2.3735
+          "min": 1.49721,
+          "central": 1.92848,
+          "max": 2.30196
         },
         {
           "timestart": "2026-12-11T06:00:00",
-          "min": 1.58684,
-          "central": 2.02819,
-          "max": 2.4048
+          "min": 1.51967,
+          "central": 1.95095,
+          "max": 2.32443
         },
         {
           "timestart": "2026-12-11T07:00:00",
-          "min": 1.56627,
-          "central": 2.00762,
-          "max": 2.38423
+          "min": 1.49001,
+          "central": 1.92129,
+          "max": 2.29477
         },
         {
           "timestart": "2026-12-11T08:00:00",
-          "min": 1.46609,
-          "central": 1.90744,
-          "max": 2.28406
+          "min": 1.38037,
+          "central": 1.81165,
+          "max": 2.18513
         },
         {
           "timestart": "2026-12-11T09:00:00",
-          "min": 1.31225,
-          "central": 1.7536,
-          "max": 2.13021
+          "min": 1.20781,
+          "central": 1.63909,
+          "max": 2.01257
         },
         {
           "timestart": "2026-12-11T10:00:00",
-          "min": 1.12442,
-          "central": 1.56577,
-          "max": 1.94238
+          "min": 1.00111,
+          "central": 1.43238,
+          "max": 1.80586
         },
         {
           "timestart": "2026-12-11T11:00:00",
-          "min": 0.9357,
-          "central": 1.37705,
-          "max": 1.75366
+          "min": 0.802489,
+          "central": 1.23377,
+          "max": 1.60724
         },
         {
           "timestart": "2026-12-11T12:00:00",
-          "min": 0.767547,
-          "central": 1.2089,
-          "max": 1.58551
+          "min": 0.651502,
+          "central": 1.08278,
+          "max": 1.45626
         },
         {
           "timestart": "2026-12-11T13:00:00",
-          "min": 0.647693,
-          "central": 1.08904,
-          "max": 1.46565
+          "min": 0.549047,
+          "central": 0.980324,
+          "max": 1.3538
         },
         {
           "timestart": "2026-12-11T14:00:00",
-          "min": 0.580611,
-          "central": 1.02196,
-          "max": 1.39857
+          "min": 0.499617,
+          "central": 0.930894,
+          "max": 1.30437
         },
         {
           "timestart": "2026-12-11T15:00:00",
-          "min": 0.517106,
-          "central": 0.958456,
-          "max": 1.33507
+          "min": 0.453783,
+          "central": 0.88506,
+          "max": 1.25854
         },
         {
           "timestart": "2026-12-11T16:00:00",
-          "min": 0.474174,
-          "central": 0.915523,
-          "max": 1.29214
+          "min": 0.437605,
+          "central": 0.868882,
+          "max": 1.24236
         },
         {
           "timestart": "2026-12-11T17:00:00",
-          "min": 0.484013,
-          "central": 0.925362,
-          "max": 1.30197
+          "min": 0.483441,
+          "central": 0.914718,
+          "max": 1.2882
         },
         {
           "timestart": "2026-12-11T18:00:00",
-          "min": 0.585978,
-          "central": 1.02733,
-          "max": 1.40394
+          "min": 0.639818,
+          "central": 1.0711,
+          "max": 1.44457
         },
         {
           "timestart": "2026-12-11T19:00:00",
-          "min": 0.792591,
-          "central": 1.23394,
-          "max": 1.61055
+          "min": 0.856411,
+          "central": 1.28769,
+          "max": 1.66117
         },
         {
           "timestart": "2026-12-11T20:00:00",
-          "min": 1.01709,
-          "central": 1.45844,
-          "max": 1.83505
+          "min": 1.08199,
+          "central": 1.51327,
+          "max": 1.88675
         },
         {
           "timestart": "2026-12-11T21:00:00",
-          "min": 1.18345,
-          "central": 1.6248,
-          "max": 2.00141
+          "min": 1.25815,
+          "central": 1.68942,
+          "max": 2.0629
         },
         {
           "timestart": "2026-12-11T22:00:00",
-          "min": 1.27469,
-          "central": 1.71604,
-          "max": 2.09265
+          "min": 1.3588,
+          "central": 1.79008,
+          "max": 2.16356
         },
         {
           "timestart": "2026-12-11T23:00:00",
-          "min": 1.30152,
-          "central": 1.74287,
-          "max": 2.11949
+          "min": 1.37678,
+          "central": 1.80805,
+          "max": 2.18153
         },
         {
           "timestart": "2026-12-12T00:00:00",
-          "min": 1.2729,
-          "central": 1.71425,
-          "max": 2.09086
+          "min": 1.33903,
+          "central": 1.77031,
+          "max": 2.14379
         },
         {
           "timestart": "2026-12-12T01:00:00",
-          "min": 1.21923,
-          "central": 1.66058,
-          "max": 2.0372
+          "min": 1.27612,
+          "central": 1.7074,
+          "max": 2.08088
         },
         {
           "timestart": "2026-12-12T02:00:00",
-          "min": 1.128,
-          "central": 1.56935,
-          "max": 1.94596
+          "min": 1.18445,
+          "central": 1.61573,
+          "max": 1.9892
         },
         {
           "timestart": "2026-12-12T03:00:00",
-          "min": 1.00368,
-          "central": 1.44503,
-          "max": 1.82164
+          "min": 1.05952,
+          "central": 1.4908,
+          "max": 1.86428
         },
         {
           "timestart": "2026-12-12T04:00:00",
-          "min": 0.877562,
-          "central": 1.31891,
-          "max": 1.69552
+          "min": 0.932803,
+          "central": 1.36408,
+          "max": 1.73756
         },
         {
           "timestart": "2026-12-12T05:00:00",
-          "min": 0.785436,
-          "central": 1.22679,
-          "max": 1.6034
+          "min": 0.840235,
+          "central": 1.27151,
+          "max": 1.64499
         },
         {
           "timestart": "2026-12-12T06:00:00",
-          "min": 0.753236,
-          "central": 1.19458,
-          "max": 1.5712
+          "min": 0.789906,
+          "central": 1.22118,
+          "max": 1.59466
         },
         {
           "timestart": "2026-12-12T07:00:00",
-          "min": 0.752341,
-          "central": 1.19369,
-          "max": 1.5703
+          "min": 0.771032,
+          "central": 1.20231,
+          "max": 1.57579
         },
         {
           "timestart": "2026-12-12T08:00:00",
-          "min": 0.759497,
-          "central": 1.20085,
-          "max": 1.57746
+          "min": 0.769235,
+          "central": 1.20051,
+          "max": 1.57399
         },
         {
           "timestart": "2026-12-12T09:00:00",
-          "min": 0.755919,
-          "central": 1.19727,
-          "max": 1.57388
+          "min": 0.774628,
+          "central": 1.2059,
+          "max": 1.57938
         },
         {
           "timestart": "2026-12-12T10:00:00",
-          "min": 0.73177,
-          "central": 1.17312,
-          "max": 1.54973
+          "min": 0.759349,
+          "central": 1.19063,
+          "max": 1.56411
         },
         {
           "timestart": "2026-12-12T11:00:00",
-          "min": 0.660215,
-          "central": 1.10156,
-          "max": 1.47818
+          "min": 0.687451,
+          "central": 1.11873,
+          "max": 1.49221
         },
         {
           "timestart": "2026-12-12T12:00:00",
-          "min": 0.556462,
-          "central": 0.997811,
-          "max": 1.37442
+          "min": 0.583199,
+          "central": 1.01448,
+          "max": 1.38796
         },
         {
           "timestart": "2026-12-12T13:00:00",
-          "min": 0.440185,
-          "central": 0.881535,
-          "max": 1.25815
+          "min": 0.484339,
+          "central": 0.915616,
+          "max": 1.2891
         },
         {
           "timestart": "2026-12-12T14:00:00",
-          "min": 0.368631,
-          "central": 0.80998,
-          "max": 1.18659
+          "min": 0.421428,
+          "central": 0.852705,
+          "max": 1.22618
         },
         {
           "timestart": "2026-12-12T15:00:00",
-          "min": 0.324804,
-          "central": 0.766153,
-          "max": 1.14277
+          "min": 0.395365,
+          "central": 0.826642,
+          "max": 1.20012
         },
         {
           "timestart": "2026-12-12T16:00:00",
-          "min": 0.303337,
-          "central": 0.744687,
-          "max": 1.1213
+          "min": 0.409744,
+          "central": 0.841021,
+          "max": 1.2145
         },
         {
           "timestart": "2026-12-12T17:00:00",
-          "min": 0.328382,
-          "central": 0.769732,
-          "max": 1.14634
+          "min": 0.452884,
+          "central": 0.884161,
+          "max": 1.25764
         },
         {
           "timestart": "2026-12-12T18:00:00",
-          "min": 0.43303,
-          "central": 0.874379,
-          "max": 1.25099
+          "min": 0.567021,
+          "central": 0.998298,
+          "max": 1.37178
         },
         {
           "timestart": "2026-12-12T19:00:00",
-          "min": 0.640538,
-          "central": 1.08189,
-          "max": 1.4585
+          "min": 0.757552,
+          "central": 1.18883,
+          "max": 1.56231
         },
         {
           "timestart": "2026-12-12T20:00:00",
-          "min": 0.863251,
-          "central": 1.3046,
-          "max": 1.68121
+          "min": 0.981335,
+          "central": 1.41261,
+          "max": 1.78609
         },
         {
           "timestart": "2026-12-12T21:00:00",
-          "min": 1.06897,
-          "central": 1.51032,
-          "max": 1.88693
+          "min": 1.18804,
+          "central": 1.61932,
+          "max": 1.9928
+        },
+        {
+          "timestart": "2026-12-12T22:00:00",
+          "min": 1.34712,
+          "central": 1.7784,
+          "max": 2.15187
+        },
+        {
+          "timestart": "2026-12-12T23:00:00",
+          "min": 1.44239,
+          "central": 1.87366,
+          "max": 2.24714
+        },
+        {
+          "timestart": "2026-12-13T00:00:00",
+          "min": 1.48282,
+          "central": 1.9141,
+          "max": 2.28758
+        },
+        {
+          "timestart": "2026-12-13T01:00:00",
+          "min": 1.47294,
+          "central": 1.90422,
+          "max": 2.2777
+        },
+        {
+          "timestart": "2026-12-13T02:00:00",
+          "min": 1.38936,
+          "central": 1.82063,
+          "max": 2.19411
+        },
+        {
+          "timestart": "2026-12-13T03:00:00",
+          "min": 1.28061,
+          "central": 1.71189,
+          "max": 2.08537
+        },
+        {
+          "timestart": "2026-12-13T04:00:00",
+          "min": 1.1449,
+          "central": 1.57618,
+          "max": 1.94965
+        },
+        {
+          "timestart": "2026-12-13T05:00:00",
+          "min": 1.0047,
+          "central": 1.43598,
+          "max": 1.80946
+        },
+        {
+          "timestart": "2026-12-13T06:00:00",
+          "min": 0.901348,
+          "central": 1.33263,
+          "max": 1.7061
+        },
+        {
+          "timestart": "2026-12-13T07:00:00",
+          "min": 0.837538,
+          "central": 1.26882,
+          "max": 1.64229
+        },
+        {
+          "timestart": "2026-12-13T08:00:00",
+          "min": 0.797096,
+          "central": 1.22837,
+          "max": 1.60185
+        },
+        {
+          "timestart": "2026-12-13T09:00:00",
+          "min": 0.732388,
+          "central": 1.16366,
+          "max": 1.53714
         }
       ]
     }
