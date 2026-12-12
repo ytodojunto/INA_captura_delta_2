@@ -1,35 +1,21 @@
 {
-  "url_pedida": "https://alerta.ina.gob.ar/pub/datos/datos?timeStart=2026-12-09&timeEnd=2026-12-11&siteCode=19&varId=2&format=json",
+  "url_pedida": "https://alerta.ina.gob.ar/pub/datos/datos?timeStart=2026-12-11&timeEnd=2026-12-12&siteCode=19&varId=2&format=json",
   "respuesta_cruda": {
     "requestHeader": {
       "request": "datos",
-      "timeStart": "2026-12-09",
-      "timeEnd": "2026-12-11",
+      "timeStart": "2026-12-11",
+      "timeEnd": "2026-12-12",
       "siteCode": "19",
       "varId": "2",
       "format": "json"
     },
     "responseHeader": {
-      "seriesid": 19,
-      "seriesId": "19\n",
-      "timeStart": "20261209T000000",
-      "creationTime": "2026-12-10T23:22:55-03:00",
       "request": "datos",
-      "seriesmetadata": {
-        "unit_abrev": "m",
-        "procId": 1,
-        "proc_abrev": "medicion",
-        "var_abrev": "altura",
-        "varId": 2,
-        "seriesId": 19,
-        "unitId": 11
-      },
-      "sitecode": 19,
-      "responseTimestamp": "2026-12-10T23:22:55",
+      "queryUrl": "request=datos&timeStart=2026-12-11&timeEnd=2026-12-12&siteCode=19&varId=2&format=json",
+      "timeEnd": "20261212T000000",
       "sitemetadata": {
         "siteCode": 19,
         "estacion_abrev": "CORR",
-        "red_name": "escalas Prefectura Nacional",
         "geom": {
           "coordinates": [
             -58.8388696,
@@ -37,25 +23,32 @@
           ],
           "type": "Point"
         },
+        "red_name": "escalas Prefectura Nacional",
         "redId": 10
       },
-      "queryUrl": "request=datos&timeStart=2026-12-09&timeEnd=2026-12-11&siteCode=19&varId=2&format=json",
-      "timeEnd": "20261211T000000"
+      "responseTimestamp": "2026-12-11T23:13:08",
+      "seriesid": 19,
+      "seriesId": "19\n",
+      "timeStart": "20261211T000000",
+      "creationTime": "2026-12-11T23:13:08-03:00",
+      "sitecode": 19,
+      "seriesmetadata": {
+        "unit_abrev": "m",
+        "proc_abrev": "medicion",
+        "var_abrev": "altura",
+        "unitId": 11,
+        "procId": 1,
+        "seriesId": 19,
+        "varId": 2
+      }
     },
     "data": [
       {
-        "obs_id": 30036622162,
-        "timestart": "2026-12-09T00:00:00",
-        "timeend": "2026-12-09T00:00:00",
-        "valor": 6.11,
-        "timeupdate": "2026-12-09T11:39:07.759571"
-      },
-      {
-        "obs_id": 30046906368,
-        "timestart": "2026-12-10T00:00:00",
-        "timeend": "2026-12-10T00:00:00",
+        "obs_id": 30055367182,
+        "timestart": "2026-12-11T00:00:00",
+        "timeend": "2026-12-11T00:00:00",
         "valor": 6.07,
-        "timeupdate": "2026-12-10T11:49:52.481293"
+        "timeupdate": "2026-12-11T11:37:14.051793"
       }
     ]
   }
