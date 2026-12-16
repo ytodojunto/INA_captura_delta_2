@@ -1,17 +1,17 @@
 {
-  "generado_en": "2026-12-16T07:07:16.078025Z",
+  "generado_en": "2026-12-16T22:17:34.323883Z",
   "metodo": "v5: lead desde la corrida del modelo; emparejamiento por hora exacta (±30 min); error = observado − pronosticado",
-  "n_snapshots": 182,
+  "n_snapshots": 183,
   "rango_snapshots": [
     "2026-09-21T18:14:43",
-    "2026-12-16T05:14:27"
+    "2026-12-16T16:01:40"
   ],
   "tolerancia_min": 30,
   "estaciones": {
     "corrientes": {
       "sitecode": 19,
       "n_comparaciones": 357,
-      "n_snapshots_con_estacion": 182,
+      "n_snapshots_con_estacion": 183,
       "mae": 0.277,
       "rmse": 0.4512,
       "sesgo": 0.1411,
@@ -4338,7 +4338,7 @@
     "barranqueras": {
       "sitecode": 20,
       "n_comparaciones": 357,
-      "n_snapshots_con_estacion": 182,
+      "n_snapshots_con_estacion": 183,
       "mae": 0.2728,
       "rmse": 0.4346,
       "sesgo": 0.1295,
@@ -8665,7 +8665,7 @@
     "goya": {
       "sitecode": 23,
       "n_comparaciones": 357,
-      "n_snapshots_con_estacion": 182,
+      "n_snapshots_con_estacion": 183,
       "mae": 0.1889,
       "rmse": 0.285,
       "sesgo": -0.0139,
@@ -12992,7 +12992,7 @@
     "parana_ciudad": {
       "sitecode": 29,
       "n_comparaciones": 357,
-      "n_snapshots_con_estacion": 182,
+      "n_snapshots_con_estacion": 183,
       "mae": 0.2844,
       "rmse": 0.4329,
       "sesgo": 0.0845,
@@ -17319,7 +17319,7 @@
     "santa_fe": {
       "sitecode": 30,
       "n_comparaciones": 357,
-      "n_snapshots_con_estacion": 182,
+      "n_snapshots_con_estacion": 183,
       "mae": 0.2486,
       "rmse": 0.3969,
       "sesgo": 0.0764,
@@ -21646,7 +21646,7 @@
     "diamante": {
       "sitecode": 31,
       "n_comparaciones": 233,
-      "n_snapshots_con_estacion": 127,
+      "n_snapshots_con_estacion": 128,
       "mae": 0.4612,
       "rmse": 0.5232,
       "sesgo": 0.1992,
@@ -24500,13 +24500,13 @@
       "sitecode": 32,
       "n_comparaciones": 0,
       "n_snapshots_con_estacion": 0,
-      "ultimo_observado": "2026-12-15T00:00:00",
+      "ultimo_observado": "2026-12-16T00:00:00",
       "nota": "0 comparaciones: pronósticos a futuro sin observado todavía"
     },
     "san_lorenzo_san_martin": {
       "sitecode": 33,
       "n_comparaciones": 233,
-      "n_snapshots_con_estacion": 127,
+      "n_snapshots_con_estacion": 128,
       "mae": 0.3992,
       "rmse": 0.4578,
       "sesgo": 0.1727,
@@ -27359,7 +27359,7 @@
     "rosario": {
       "sitecode": 34,
       "n_comparaciones": 357,
-      "n_snapshots_con_estacion": 182,
+      "n_snapshots_con_estacion": 183,
       "mae": 0.1689,
       "rmse": 0.2405,
       "sesgo": -0.0078,
@@ -31686,7 +31686,7 @@
     "villa_constitucion": {
       "sitecode": 35,
       "n_comparaciones": 233,
-      "n_snapshots_con_estacion": 127,
+      "n_snapshots_con_estacion": 128,
       "mae": 0.3111,
       "rmse": 0.3666,
       "sesgo": 0.1826,
@@ -34538,86 +34538,38 @@
     },
     "san_nicolas": {
       "sitecode": 36,
-      "n_comparaciones": 517,
-      "n_snapshots_con_estacion": 182,
-      "mae": 0.1204,
-      "rmse": 0.2127,
-      "sesgo": -0.0016,
-      "mae_sin_sesgo": 0.1208,
-      "mae_persistencia": 0.1015,
+      "n_comparaciones": 521,
+      "n_snapshots_con_estacion": 183,
+      "mae": 0.1209,
+      "rmse": 0.2126,
+      "sesgo": -0.0001,
+      "mae_sin_sesgo": 0.1215,
+      "mae_persistencia": 0.1026,
       "por_lead_dias": {
         "0-1d": {
-          "n": 179,
-          "mae": 0.1101,
-          "rmse": 0.1966,
-          "sesgo": 0.0016,
-          "mae_persistencia": 0.0678
+          "n": 181,
+          "mae": 0.1108,
+          "rmse": 0.1964,
+          "sesgo": 0.0035,
+          "mae_persistencia": 0.0671
         },
         "1-2d": {
-          "n": 175,
-          "mae": 0.1224,
-          "rmse": 0.215,
-          "sesgo": -0.0014,
-          "mae_persistencia": 0.1146
+          "n": 176,
+          "mae": 0.1228,
+          "rmse": 0.2149,
+          "sesgo": -0.0002,
+          "mae_persistencia": 0.1141
         },
         "2-3d": {
-          "n": 163,
-          "mae": 0.1296,
-          "rmse": 0.2269,
-          "sesgo": -0.0053,
-          "mae_persistencia": 0.1246
+          "n": 164,
+          "mae": 0.1301,
+          "rmse": 0.2267,
+          "sesgo": -0.0041,
+          "mae_persistencia": 0.1295
         }
       },
       "comparaciones_truncadas": true,
       "comparaciones": [
-        {
-          "captura": "2026-09-27T17:29:11",
-          "corrida": "2026-09-27T12:25:03.979",
-          "timestart": "2026-09-28T00:00:00",
-          "observado": 2.12,
-          "pronosticado_central": 2.17,
-          "pronosticado_min": 2.17,
-          "pronosticado_max": 2.17,
-          "lead_dias": 0.48,
-          "error": -0.05,
-          "error_persistencia": 0.07
-        },
-        {
-          "captura": "2026-09-26T16:52:09",
-          "corrida": "2026-09-26T12:25:03.389",
-          "timestart": "2026-09-29T00:00:00",
-          "observado": 2.07,
-          "pronosticado_central": 2.19,
-          "pronosticado_min": 2.19,
-          "pronosticado_max": 2.19,
-          "lead_dias": 2.48,
-          "error": -0.12,
-          "error_persistencia": 0.27
-        },
-        {
-          "captura": "2026-09-27T17:29:11",
-          "corrida": "2026-09-27T12:25:03.979",
-          "timestart": "2026-09-29T00:00:00",
-          "observado": 2.07,
-          "pronosticado_central": 2.15,
-          "pronosticado_min": 2.15,
-          "pronosticado_max": 2.15,
-          "lead_dias": 1.48,
-          "error": -0.08,
-          "error_persistencia": 0.02
-        },
-        {
-          "captura": "2026-09-28T19:59:13",
-          "corrida": "2026-09-28T12:25:03.776",
-          "timestart": "2026-09-29T00:00:00",
-          "observado": 2.07,
-          "pronosticado_central": 2.17,
-          "pronosticado_min": 2.17,
-          "pronosticado_max": 2.17,
-          "lead_dias": 0.48,
-          "error": -0.1,
-          "error_persistencia": -0.05
-        },
         {
           "captura": "2026-09-27T17:29:11",
           "corrida": "2026-09-27T12:25:03.979",
@@ -40569,91 +40521,91 @@
           "lead_dias": 0.73,
           "error": 0.22,
           "error_persistencia": -0.04
+        },
+        {
+          "captura": "2026-12-13T23:49:07",
+          "corrida": "2026-12-13T18:25:03.643",
+          "timestart": "2026-12-16T00:00:00",
+          "observado": 3.74,
+          "pronosticado_central": 3.54,
+          "pronosticado_min": 3.3291,
+          "pronosticado_max": 4.31127,
+          "lead_dias": 2.23,
+          "error": 0.2,
+          "error_persistencia": 0.92
+        },
+        {
+          "captura": "2026-12-14T14:08:13",
+          "corrida": "2026-12-14T06:25:13.341",
+          "timestart": "2026-12-16T00:00:00",
+          "observado": 3.74,
+          "pronosticado_central": 3.54,
+          "pronosticado_min": 3.32386,
+          "pronosticado_max": 4.29427,
+          "lead_dias": 1.73,
+          "error": 0.2,
+          "error_persistencia": -0.04
+        },
+        {
+          "captura": "2026-12-15T11:28:13",
+          "corrida": "2026-12-15T06:25:16.877",
+          "timestart": "2026-12-16T00:00:00",
+          "observado": 3.74,
+          "pronosticado_central": 3.56,
+          "pronosticado_min": 3.50013,
+          "pronosticado_max": 3.64299,
+          "lead_dias": 0.73,
+          "error": 0.18,
+          "error_persistencia": 0.0
+        },
+        {
+          "captura": "2026-12-16T05:14:27",
+          "corrida": "2026-12-15T21:25:03.802",
+          "timestart": "2026-12-16T00:00:00",
+          "observado": 3.74,
+          "pronosticado_central": 3.56,
+          "pronosticado_min": 3.49346,
+          "pronosticado_max": 3.64356,
+          "lead_dias": 0.11,
+          "error": 0.18,
+          "error_persistencia": 0.0
         }
       ]
     },
     "ramallo": {
       "sitecode": 37,
-      "n_comparaciones": 517,
-      "n_snapshots_con_estacion": 182,
-      "mae": 0.1114,
-      "rmse": 0.1481,
-      "sesgo": 0.0205,
-      "mae_sin_sesgo": 0.1203,
-      "mae_persistencia": 0.0618,
+      "n_comparaciones": 521,
+      "n_snapshots_con_estacion": 183,
+      "mae": 0.1124,
+      "rmse": 0.1491,
+      "sesgo": 0.0222,
+      "mae_sin_sesgo": 0.1218,
+      "mae_persistencia": 0.0616,
       "por_lead_dias": {
         "0-1d": {
-          "n": 179,
-          "mae": 0.1045,
-          "rmse": 0.1437,
-          "sesgo": 0.0189,
-          "mae_persistencia": 0.0363
+          "n": 181,
+          "mae": 0.1061,
+          "rmse": 0.1454,
+          "sesgo": 0.0215,
+          "mae_persistencia": 0.0359
         },
         "1-2d": {
-          "n": 175,
-          "mae": 0.1125,
-          "rmse": 0.1479,
-          "sesgo": 0.0209,
-          "mae_persistencia": 0.065
+          "n": 176,
+          "mae": 0.1132,
+          "rmse": 0.1485,
+          "sesgo": 0.022,
+          "mae_persistencia": 0.0651
         },
         "2-3d": {
-          "n": 163,
-          "mae": 0.1177,
-          "rmse": 0.1529,
-          "sesgo": 0.0219,
-          "mae_persistencia": 0.0864
+          "n": 164,
+          "mae": 0.1185,
+          "rmse": 0.1537,
+          "sesgo": 0.0233,
+          "mae_persistencia": 0.0863
         }
       },
       "comparaciones_truncadas": true,
       "comparaciones": [
-        {
-          "captura": "2026-09-27T17:29:11",
-          "corrida": "2026-09-27T12:25:03.979",
-          "timestart": "2026-09-28T00:00:00",
-          "observado": 1.88,
-          "pronosticado_central": 1.92,
-          "pronosticado_min": 1.92,
-          "pronosticado_max": 1.92,
-          "lead_dias": 0.48,
-          "error": -0.04,
-          "error_persistencia": 0.16
-        },
-        {
-          "captura": "2026-09-26T16:52:09",
-          "corrida": "2026-09-26T12:25:03.389",
-          "timestart": "2026-09-29T00:00:00",
-          "observado": 1.79,
-          "pronosticado_central": 1.91,
-          "pronosticado_min": 1.91,
-          "pronosticado_max": 1.91,
-          "lead_dias": 2.48,
-          "error": -0.12,
-          "error_persistencia": 0.29
-        },
-        {
-          "captura": "2026-09-27T17:29:11",
-          "corrida": "2026-09-27T12:25:03.979",
-          "timestart": "2026-09-29T00:00:00",
-          "observado": 1.79,
-          "pronosticado_central": 1.88,
-          "pronosticado_min": 1.88,
-          "pronosticado_max": 1.88,
-          "lead_dias": 1.48,
-          "error": -0.09,
-          "error_persistencia": 0.07
-        },
-        {
-          "captura": "2026-09-28T19:59:13",
-          "corrida": "2026-09-28T12:25:03.776",
-          "timestart": "2026-09-29T00:00:00",
-          "observado": 1.79,
-          "pronosticado_central": 1.9,
-          "pronosticado_min": 1.9,
-          "pronosticado_max": 1.9,
-          "lead_dias": 0.48,
-          "error": -0.11,
-          "error_persistencia": -0.09
-        },
         {
           "captura": "2026-09-27T17:29:11",
           "corrida": "2026-09-27T12:25:03.979",
@@ -46605,6 +46557,54 @@
           "lead_dias": 0.73,
           "error": 0.25,
           "error_persistencia": -0.08
+        },
+        {
+          "captura": "2026-12-13T23:49:07",
+          "corrida": "2026-12-13T18:25:03.643",
+          "timestart": "2026-12-16T00:00:00",
+          "observado": 3.4,
+          "pronosticado_central": 3.15,
+          "pronosticado_min": 3.06354,
+          "pronosticado_max": 3.23783,
+          "lead_dias": 2.23,
+          "error": 0.25,
+          "error_persistencia": -0.08
+        },
+        {
+          "captura": "2026-12-14T14:08:13",
+          "corrida": "2026-12-14T06:25:13.341",
+          "timestart": "2026-12-16T00:00:00",
+          "observado": 3.4,
+          "pronosticado_central": 3.17,
+          "pronosticado_min": 3.07102,
+          "pronosticado_max": 3.27341,
+          "lead_dias": 1.73,
+          "error": 0.23,
+          "error_persistencia": -0.08
+        },
+        {
+          "captura": "2026-12-15T11:28:13",
+          "corrida": "2026-12-15T06:25:16.877",
+          "timestart": "2026-12-16T00:00:00",
+          "observado": 3.4,
+          "pronosticado_central": 3.15,
+          "pronosticado_min": 3.05646,
+          "pronosticado_max": 3.25243,
+          "lead_dias": 0.73,
+          "error": 0.25,
+          "error_persistencia": 0.0
+        },
+        {
+          "captura": "2026-12-16T05:14:27",
+          "corrida": "2026-12-15T21:25:03.802",
+          "timestart": "2026-12-16T00:00:00",
+          "observado": 3.4,
+          "pronosticado_central": 3.14,
+          "pronosticado_min": 3.0465,
+          "pronosticado_max": 3.23689,
+          "lead_dias": 0.11,
+          "error": 0.26,
+          "error_persistencia": 0.0
         }
       ]
     },
@@ -46612,98 +46612,50 @@
       "sitecode": 38,
       "n_comparaciones": 0,
       "n_snapshots_con_estacion": 0,
-      "ultimo_observado": "2026-12-15T00:00:00",
+      "ultimo_observado": "2026-12-16T00:00:00",
       "nota": "0 comparaciones: pronósticos a futuro sin observado todavía"
     },
     "baradero": {
       "sitecode": 39,
       "n_comparaciones": 0,
       "n_snapshots_con_estacion": 0,
-      "ultimo_observado": "2026-12-15T00:00:00",
+      "ultimo_observado": "2026-12-16T00:00:00",
       "nota": "0 comparaciones: pronósticos a futuro sin observado todavía"
     },
     "campana": {
       "sitecode": 41,
-      "n_comparaciones": 517,
-      "n_snapshots_con_estacion": 182,
-      "mae": 0.3731,
-      "rmse": 0.4227,
-      "sesgo": -0.3422,
-      "mae_sin_sesgo": 0.1948,
-      "mae_persistencia": 0.3155,
+      "n_comparaciones": 521,
+      "n_snapshots_con_estacion": 183,
+      "mae": 0.3704,
+      "rmse": 0.421,
+      "sesgo": -0.3395,
+      "mae_sin_sesgo": 0.1963,
+      "mae_persistencia": 0.315,
       "por_lead_dias": {
         "0-1d": {
-          "n": 179,
-          "mae": 0.3558,
-          "rmse": 0.4045,
-          "sesgo": -0.3315,
-          "mae_persistencia": 0.236
+          "n": 181,
+          "mae": 0.3522,
+          "rmse": 0.4023,
+          "sesgo": -0.3275,
+          "mae_persistencia": 0.235
         },
         "1-2d": {
-          "n": 175,
-          "mae": 0.382,
-          "rmse": 0.4314,
-          "sesgo": -0.3478,
-          "mae_persistencia": 0.357
+          "n": 176,
+          "mae": 0.3799,
+          "rmse": 0.4301,
+          "sesgo": -0.3459,
+          "mae_persistencia": 0.3578
         },
         "2-3d": {
-          "n": 163,
-          "mae": 0.3825,
-          "rmse": 0.4325,
-          "sesgo": -0.3479,
-          "mae_persistencia": 0.3584
+          "n": 164,
+          "mae": 0.3802,
+          "rmse": 0.4312,
+          "sesgo": -0.3458,
+          "mae_persistencia": 0.3574
         }
       },
       "comparaciones_truncadas": true,
       "comparaciones": [
-        {
-          "captura": "2026-09-27T17:29:11",
-          "corrida": "2026-09-27T12:25:03.979",
-          "timestart": "2026-09-28T00:00:00",
-          "observado": 0.6,
-          "pronosticado_central": 0.749089,
-          "pronosticado_min": 0.575663,
-          "pronosticado_max": 0.915471,
-          "lead_dias": 0.48,
-          "error": -0.1491,
-          "error_persistencia": -0.25
-        },
-        {
-          "captura": "2026-09-26T16:52:09",
-          "corrida": "2026-09-26T12:25:03.389",
-          "timestart": "2026-09-29T00:00:00",
-          "observado": 0.45,
-          "pronosticado_central": 0.75824,
-          "pronosticado_min": 0.59981,
-          "pronosticado_max": 0.927878,
-          "lead_dias": 2.48,
-          "error": -0.3082,
-          "error_persistencia": 0.25
-        },
-        {
-          "captura": "2026-09-27T17:29:11",
-          "corrida": "2026-09-27T12:25:03.979",
-          "timestart": "2026-09-29T00:00:00",
-          "observado": 0.45,
-          "pronosticado_central": 0.749089,
-          "pronosticado_min": 0.575663,
-          "pronosticado_max": 0.915471,
-          "lead_dias": 1.48,
-          "error": -0.2991,
-          "error_persistencia": -0.4
-        },
-        {
-          "captura": "2026-09-28T19:59:13",
-          "corrida": "2026-09-28T12:25:03.776",
-          "timestart": "2026-09-29T00:00:00",
-          "observado": 0.45,
-          "pronosticado_central": 0.706223,
-          "pronosticado_min": 0.513291,
-          "pronosticado_max": 0.874919,
-          "lead_dias": 0.48,
-          "error": -0.2562,
-          "error_persistencia": -0.15
-        },
         {
           "captura": "2026-09-27T17:29:11",
           "corrida": "2026-09-27T12:25:03.979",
@@ -52655,6 +52607,54 @@
           "lead_dias": 0.73,
           "error": -0.22,
           "error_persistencia": 0.2
+        },
+        {
+          "captura": "2026-12-13T23:49:07",
+          "corrida": "2026-12-13T18:25:03.643",
+          "timestart": "2026-12-16T00:00:00",
+          "observado": 1.2,
+          "pronosticado_central": 1.19,
+          "pronosticado_min": 0.99176,
+          "pronosticado_max": 1.56016,
+          "lead_dias": 2.23,
+          "error": 0.01,
+          "error_persistencia": 0.2
+        },
+        {
+          "captura": "2026-12-14T14:08:13",
+          "corrida": "2026-12-14T06:25:13.341",
+          "timestart": "2026-12-16T00:00:00",
+          "observado": 1.2,
+          "pronosticado_central": 1.21,
+          "pronosticado_min": 1.00958,
+          "pronosticado_max": 1.57672,
+          "lead_dias": 1.73,
+          "error": -0.01,
+          "error_persistencia": 0.5
+        },
+        {
+          "captura": "2026-12-15T11:28:13",
+          "corrida": "2026-12-15T06:25:16.877",
+          "timestart": "2026-12-16T00:00:00",
+          "observado": 1.2,
+          "pronosticado_central": 1.17,
+          "pronosticado_min": 0.963105,
+          "pronosticado_max": 1.5173,
+          "lead_dias": 0.73,
+          "error": 0.03,
+          "error_persistencia": 0.3
+        },
+        {
+          "captura": "2026-12-16T05:14:27",
+          "corrida": "2026-12-15T21:25:03.802",
+          "timestart": "2026-12-16T00:00:00",
+          "observado": 1.2,
+          "pronosticado_central": 1.17,
+          "pronosticado_min": 0.96436,
+          "pronosticado_max": 1.53505,
+          "lead_dias": 0.11,
+          "error": 0.03,
+          "error_persistencia": 0.0
         }
       ]
     },
@@ -52662,141 +52662,57 @@
       "sitecode": 45,
       "n_comparaciones": 0,
       "n_snapshots_con_estacion": 0,
-      "ultimo_observado": "2026-12-15T00:00:00",
+      "ultimo_observado": "2026-12-16T00:00:00",
       "nota": "0 comparaciones: pronósticos a futuro sin observado todavía"
     },
     "martin_garcia": {
       "sitecode": 47,
       "n_comparaciones": 0,
       "n_snapshots_con_estacion": 0,
-      "ultimo_observado": "2026-12-15T00:00:00",
+      "ultimo_observado": "2026-12-16T00:00:00",
       "nota": "0 comparaciones: pronósticos a futuro sin observado todavía"
     },
     "san_fernando": {
       "sitecode": 52,
-      "n_comparaciones": 16178,
-      "n_snapshots_con_estacion": 182,
-      "mae": 0.1867,
-      "rmse": 0.247,
+      "n_comparaciones": 16185,
+      "n_snapshots_con_estacion": 183,
+      "mae": 0.1866,
+      "rmse": 0.2469,
       "sesgo": -0.0061,
-      "mae_sin_sesgo": 0.1869,
-      "mae_persistencia": 0.4907,
+      "mae_sin_sesgo": 0.1868,
+      "mae_persistencia": 0.4908,
       "por_lead_dias": {
         "0-1d": {
-          "n": 3386,
-          "mae": 0.1577,
+          "n": 3388,
+          "mae": 0.1576,
           "rmse": 0.2023,
           "sesgo": -0.0082,
-          "mae_persistencia": 0.3423
+          "mae_persistencia": 0.3421
         },
         "1-2d": {
-          "n": 4258,
-          "mae": 0.1844,
-          "rmse": 0.2482,
+          "n": 4259,
+          "mae": 0.1843,
+          "rmse": 0.2481,
           "sesgo": -0.0063,
           "mae_persistencia": 0.4874
         },
         "2-3d": {
-          "n": 4202,
-          "mae": 0.1973,
-          "rmse": 0.2601,
+          "n": 4204,
+          "mae": 0.1972,
+          "rmse": 0.26,
           "sesgo": -0.003,
-          "mae_persistencia": 0.557
+          "mae_persistencia": 0.5571
         },
         "3-5d": {
-          "n": 4332,
+          "n": 4334,
           "mae": 0.2013,
-          "rmse": 0.264,
-          "sesgo": -0.0073,
-          "mae_persistencia": 0.5457
+          "rmse": 0.2639,
+          "sesgo": -0.0074,
+          "mae_persistencia": 0.546
         }
       },
       "comparaciones_truncadas": true,
       "comparaciones": [
-        {
-          "captura": "2026-12-10T04:09:40",
-          "corrida": "2026-12-09T09:00:00",
-          "timestart": "2026-12-12T07:00:00",
-          "observado": 0.894195,
-          "pronosticado_central": 1.20231,
-          "pronosticado_min": 0.771032,
-          "pronosticado_max": 1.57579,
-          "lead_dias": 2.92,
-          "error": -0.3081,
-          "error_persistencia": 0.2293
-        },
-        {
-          "captura": "2026-12-10T19:42:52",
-          "corrida": "2026-12-10T03:00:00",
-          "timestart": "2026-12-12T07:00:00",
-          "observado": 0.894195,
-          "pronosticado_central": 1.22854,
-          "pronosticado_min": 0.771384,
-          "pronosticado_max": 1.61573,
-          "lead_dias": 2.17,
-          "error": -0.3343,
-          "error_persistencia": -0.2258
-        },
-        {
-          "captura": "2026-12-11T09:52:39",
-          "corrida": "2026-12-10T15:00:00",
-          "timestart": "2026-12-12T07:00:00",
-          "observado": 0.894195,
-          "pronosticado_central": 1.25597,
-          "pronosticado_min": 0.806183,
-          "pronosticado_max": 1.65099,
-          "lead_dias": 1.67,
-          "error": -0.3618,
-          "error_persistencia": -0.9458
-        },
-        {
-          "captura": "2026-12-12T03:23:27",
-          "corrida": "2026-12-11T09:00:00",
-          "timestart": "2026-12-12T07:00:00",
-          "observado": 0.894195,
-          "pronosticado_central": 1.22145,
-          "pronosticado_min": 0.780909,
-          "pronosticado_max": 1.61577,
-          "lead_dias": 0.92,
-          "error": -0.3273,
-          "error_persistencia": -0.4693
-        },
-        {
-          "captura": "2026-12-12T18:57:40",
-          "corrida": "2026-12-12T03:00:00",
-          "timestart": "2026-12-12T07:00:00",
-          "observado": 0.894195,
-          "pronosticado_central": 1.20998,
-          "pronosticado_min": 0.763089,
-          "pronosticado_max": 1.59262,
-          "lead_dias": 0.17,
-          "error": -0.3158,
-          "error_persistencia": 0.1942
-        },
-        {
-          "captura": "2026-12-09T00:59:36",
-          "corrida": "2026-12-08T09:00:00",
-          "timestart": "2026-12-12T08:00:00",
-          "observado": 0.965042,
-          "pronosticado_central": 1.35389,
-          "pronosticado_min": 0.904999,
-          "pronosticado_max": 1.698,
-          "lead_dias": 3.96,
-          "error": -0.3888,
-          "error_persistencia": -0.2758
-        },
-        {
-          "captura": "2026-12-09T12:47:36",
-          "corrida": "2026-12-08T21:00:00",
-          "timestart": "2026-12-12T08:00:00",
-          "observado": 0.965042,
-          "pronosticado_central": 1.20085,
-          "pronosticado_min": 0.759497,
-          "pronosticado_max": 1.57746,
-          "lead_dias": 3.46,
-          "error": -0.2358,
-          "error_persistencia": 0.3508
-        },
         {
           "captura": "2026-12-10T04:09:40",
           "corrida": "2026-12-09T09:00:00",
@@ -58712,6 +58628,90 @@
           "lead_dias": 1.33,
           "error": 0.1387,
           "error_persistencia": 0.4068
+        },
+        {
+          "captura": "2026-12-12T18:57:40",
+          "corrida": "2026-12-12T03:00:00",
+          "timestart": "2026-12-16T00:00:00",
+          "observado": 1.90751,
+          "pronosticado_central": 2.181,
+          "pronosticado_min": 1.73412,
+          "pronosticado_max": 2.56365,
+          "lead_dias": 3.88,
+          "error": -0.2735,
+          "error_persistencia": 1.2075
+        },
+        {
+          "captura": "2026-12-13T07:58:23",
+          "corrida": "2026-12-12T09:00:00",
+          "timestart": "2026-12-16T00:00:00",
+          "observado": 1.90751,
+          "pronosticado_central": 2.0063,
+          "pronosticado_min": 1.56787,
+          "pronosticado_max": 2.38,
+          "lead_dias": 3.62,
+          "error": -0.0988,
+          "error_persistencia": 1.0478
+        },
+        {
+          "captura": "2026-12-13T23:49:07",
+          "corrida": "2026-12-13T03:00:00",
+          "timestart": "2026-12-16T00:00:00",
+          "observado": 1.90751,
+          "pronosticado_central": 1.89548,
+          "pronosticado_min": 1.55104,
+          "pronosticado_max": 2.23335,
+          "lead_dias": 2.88,
+          "error": 0.012,
+          "error_persistencia": 0.9175
+        },
+        {
+          "captura": "2026-12-14T14:08:13",
+          "corrida": "2026-12-13T21:00:00",
+          "timestart": "2026-12-16T00:00:00",
+          "observado": 1.90751,
+          "pronosticado_central": 1.89608,
+          "pronosticado_min": 1.53292,
+          "pronosticado_max": 2.22593,
+          "lead_dias": 2.12,
+          "error": 0.0114,
+          "error_persistencia": 0.7616
+        },
+        {
+          "captura": "2026-12-15T11:28:13",
+          "corrida": "2026-12-14T15:00:00",
+          "timestart": "2026-12-16T00:00:00",
+          "observado": 1.90751,
+          "pronosticado_central": 1.86726,
+          "pronosticado_min": 1.50354,
+          "pronosticado_max": 2.17866,
+          "lead_dias": 1.38,
+          "error": 0.0403,
+          "error_persistencia": 0.4534
+        },
+        {
+          "captura": "2026-12-16T05:14:27",
+          "corrida": "2026-12-15T15:00:00",
+          "timestart": "2026-12-16T00:00:00",
+          "observado": 1.90751,
+          "pronosticado_central": 1.87063,
+          "pronosticado_min": 1.50585,
+          "pronosticado_max": 2.18449,
+          "lead_dias": 0.38,
+          "error": 0.0369,
+          "error_persistencia": 0.0
+        },
+        {
+          "captura": "2026-12-16T16:01:40",
+          "corrida": "2026-12-15T21:00:00",
+          "timestart": "2026-12-16T00:00:00",
+          "observado": 1.90751,
+          "pronosticado_central": 1.86054,
+          "pronosticado_min": 1.49533,
+          "pronosticado_max": 2.16653,
+          "lead_dias": 0.12,
+          "error": 0.047,
+          "error_persistencia": 0.0
         }
       ]
     },
@@ -58719,14 +58719,14 @@
       "sitecode": 85,
       "n_comparaciones": 0,
       "n_snapshots_con_estacion": 0,
-      "ultimo_observado": "2026-12-15T23:40:00",
+      "ultimo_observado": "2026-12-16T00:00:00",
       "nota": "0 comparaciones: pronósticos a futuro sin observado todavía"
     },
     "la_plata": {
       "sitecode": 86,
       "n_comparaciones": 0,
       "n_snapshots_con_estacion": 0,
-      "ultimo_observado": "2026-12-15T00:00:00",
+      "ultimo_observado": "2026-12-16T00:00:00",
       "nota": "0 comparaciones: pronósticos a futuro sin observado todavía"
     }
   }
