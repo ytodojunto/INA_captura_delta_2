@@ -1,54 +1,54 @@
 {
-  "url_pedida": "https://alerta.ina.gob.ar/pub/datos/datos?timeStart=2026-12-15&timeEnd=2026-12-16&siteCode=19&varId=2&format=json",
+  "url_pedida": "https://alerta.ina.gob.ar/pub/datos/datos?timeStart=2026-12-16&timeEnd=2026-12-16&siteCode=19&varId=2&format=json",
   "respuesta_cruda": {
     "requestHeader": {
       "request": "datos",
-      "timeStart": "2026-12-15",
+      "timeStart": "2026-12-16",
       "timeEnd": "2026-12-16",
       "siteCode": "19",
       "varId": "2",
       "format": "json"
     },
     "responseHeader": {
-      "timeEnd": "20261216T000000",
-      "request": "datos",
-      "seriesid": 19,
       "seriesId": "19\n",
-      "queryUrl": "request=datos&timeStart=2026-12-15&timeEnd=2026-12-16&siteCode=19&varId=2&format=json",
-      "timeStart": "20261215T000000",
-      "responseTimestamp": "2026-12-16T01:09:32",
+      "seriesid": 19,
+      "request": "datos",
       "seriesmetadata": {
         "var_abrev": "altura",
-        "proc_abrev": "medicion",
         "varId": 2,
-        "procId": 1,
+        "unit_abrev": "m",
         "unitId": 11,
-        "seriesId": 19,
-        "unit_abrev": "m"
+        "proc_abrev": "medicion",
+        "procId": 1,
+        "seriesId": 19
       },
+      "timeStart": "20261216T000000",
       "sitemetadata": {
-        "siteCode": 19,
-        "red_name": "escalas Prefectura Nacional",
         "geom": {
+          "type": "Point",
           "coordinates": [
             -58.8388696,
             -27.46364349
-          ],
-          "type": "Point"
+          ]
         },
-        "redId": 10,
-        "estacion_abrev": "CORR"
+        "estacion_abrev": "CORR",
+        "siteCode": 19,
+        "red_name": "escalas Prefectura Nacional",
+        "redId": 10
       },
-      "creationTime": "2026-12-16T01:09:32-03:00",
-      "sitecode": 19
+      "queryUrl": "request=datos&timeStart=2026-12-16&timeEnd=2026-12-16&siteCode=19&varId=2&format=json",
+      "responseTimestamp": "2026-12-16T16:19:23",
+      "timeEnd": "20261216T000000",
+      "sitecode": 19,
+      "creationTime": "2026-12-16T16:19:23-03:00"
     },
     "data": [
       {
-        "obs_id": 30088486083,
-        "timestart": "2026-12-15T00:00:00",
-        "timeend": "2026-12-15T00:00:00",
-        "valor": 6.68,
-        "timeupdate": "2026-12-15T10:38:41.453436"
+        "obs_id": 30099076187,
+        "timestart": "2026-12-16T00:00:00",
+        "timeend": "2026-12-16T00:00:00",
+        "valor": 6.9,
+        "timeupdate": "2026-12-16T11:41:51.193423"
       }
     ]
   }
