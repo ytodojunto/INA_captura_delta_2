@@ -1,46 +1,46 @@
 {
-  "url_pedida": "https://alerta.ina.gob.ar/pub/datos/datos?timeStart=2026-12-16&timeEnd=2026-12-16&siteCode=19&varId=2&format=json",
+  "url_pedida": "https://alerta.ina.gob.ar/pub/datos/datos?timeStart=2026-12-16&timeEnd=2026-12-17&siteCode=19&varId=2&format=json",
   "respuesta_cruda": {
     "requestHeader": {
       "request": "datos",
       "timeStart": "2026-12-16",
-      "timeEnd": "2026-12-16",
+      "timeEnd": "2026-12-17",
       "siteCode": "19",
       "varId": "2",
       "format": "json"
     },
     "responseHeader": {
+      "timeStart": "20261216T000000",
+      "creationTime": "2026-12-17T12:39:01-03:00",
+      "responseTimestamp": "2026-12-17T12:39:01",
+      "timeEnd": "20261217T000000",
+      "queryUrl": "request=datos&timeStart=2026-12-16&timeEnd=2026-12-17&siteCode=19&varId=2&format=json",
       "seriesId": "19\n",
+      "sitecode": 19,
       "seriesid": 19,
-      "request": "datos",
       "seriesmetadata": {
         "var_abrev": "altura",
+        "unitId": 11,
+        "procId": 1,
+        "seriesId": 19,
         "varId": 2,
         "unit_abrev": "m",
-        "unitId": 11,
-        "proc_abrev": "medicion",
-        "procId": 1,
-        "seriesId": 19
+        "proc_abrev": "medicion"
       },
-      "timeStart": "20261216T000000",
       "sitemetadata": {
+        "redId": 10,
+        "red_name": "escalas Prefectura Nacional",
+        "estacion_abrev": "CORR",
         "geom": {
-          "type": "Point",
           "coordinates": [
             -58.8388696,
             -27.46364349
-          ]
+          ],
+          "type": "Point"
         },
-        "estacion_abrev": "CORR",
-        "siteCode": 19,
-        "red_name": "escalas Prefectura Nacional",
-        "redId": 10
+        "siteCode": 19
       },
-      "queryUrl": "request=datos&timeStart=2026-12-16&timeEnd=2026-12-16&siteCode=19&varId=2&format=json",
-      "responseTimestamp": "2026-12-16T16:19:23",
-      "timeEnd": "20261216T000000",
-      "sitecode": 19,
-      "creationTime": "2026-12-16T16:19:23-03:00"
+      "request": "datos"
     },
     "data": [
       {
@@ -49,6 +49,13 @@
         "timeend": "2026-12-16T00:00:00",
         "valor": 6.9,
         "timeupdate": "2026-12-16T11:41:51.193423"
+      },
+      {
+        "obs_id": 30107473768,
+        "timestart": "2026-12-17T00:00:00",
+        "timeend": "2026-12-17T00:00:00",
+        "valor": 7.2,
+        "timeupdate": "2026-12-17T11:38:29.060321"
       }
     ]
   }
