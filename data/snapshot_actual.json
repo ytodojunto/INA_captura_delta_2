@@ -1,11 +1,11 @@
 {
-  "generado_en": "2026-12-22T01:27:10.243594Z",
+  "generado_en": "2026-12-22T07:58:34.136359Z",
   "estaciones": {
     "corrientes": {
       "sitecode": 19,
       "modelo": "tabprono",
       "corrida_forecastdate": "2026-12-18T00:00:00",
-      "corid": 1264881,
+      "corid": 1264925,
       "n_puntos": 2,
       "serie": [
         {
@@ -26,7 +26,7 @@
       "sitecode": 20,
       "modelo": "tabprono",
       "corrida_forecastdate": "2026-12-18T00:00:00",
-      "corid": 1264881,
+      "corid": 1264925,
       "n_puntos": 2,
       "serie": [
         {
@@ -47,7 +47,7 @@
       "sitecode": 23,
       "modelo": "tabprono",
       "corrida_forecastdate": "2026-12-18T00:00:00",
-      "corid": 1264881,
+      "corid": 1264925,
       "n_puntos": 2,
       "serie": [
         {
@@ -68,7 +68,7 @@
       "sitecode": 29,
       "modelo": "tabprono",
       "corrida_forecastdate": "2026-12-18T00:00:00",
-      "corid": 1264881,
+      "corid": 1264925,
       "n_puntos": 2,
       "serie": [
         {
@@ -89,7 +89,7 @@
       "sitecode": 30,
       "modelo": "tabprono",
       "corrida_forecastdate": "2026-12-18T00:00:00",
-      "corid": 1264881,
+      "corid": 1264925,
       "n_puntos": 2,
       "serie": [
         {
@@ -110,7 +110,7 @@
       "sitecode": 31,
       "modelo": "parana_estacional_sissa",
       "corrida_forecastdate": "2026-12-21T09:00:00",
-      "corid": 1264671,
+      "corid": 1264939,
       "n_puntos": 2,
       "serie": [
         {
@@ -131,7 +131,7 @@
       "sitecode": 33,
       "modelo": "parana_estacional_sissa",
       "corrida_forecastdate": "2026-12-21T09:00:00",
-      "corid": 1264671,
+      "corid": 1264939,
       "n_puntos": 2,
       "serie": [
         {
@@ -152,7 +152,7 @@
       "sitecode": 34,
       "modelo": "tabprono",
       "corrida_forecastdate": "2026-12-18T00:00:00",
-      "corid": 1264881,
+      "corid": 1264925,
       "n_puntos": 2,
       "serie": [
         {
@@ -173,7 +173,7 @@
       "sitecode": 35,
       "modelo": "parana_estacional_sissa",
       "corrida_forecastdate": "2026-12-21T09:00:00",
-      "corid": 1264671,
+      "corid": 1264939,
       "n_puntos": 2,
       "serie": [
         {
@@ -194,7 +194,7 @@
       "sitecode": 36,
       "modelo": "288_ajuste_salidas",
       "corrida_forecastdate": "2026-12-21T21:25:03.886",
-      "corid": 1264891,
+      "corid": 1264935,
       "n_puntos": 70,
       "serie": [
         {
@@ -623,7 +623,7 @@
       "sitecode": 37,
       "modelo": "288_ajuste_salidas",
       "corrida_forecastdate": "2026-12-21T21:25:03.886",
-      "corid": 1264891,
+      "corid": 1264935,
       "n_puntos": 70,
       "serie": [
         {
@@ -1052,7 +1052,7 @@
       "sitecode": 41,
       "modelo": "288_ajuste_salidas",
       "corrida_forecastdate": "2026-12-21T21:25:03.886",
-      "corid": 1264891,
+      "corid": 1264935,
       "n_puntos": 70,
       "serie": [
         {
@@ -1481,7 +1481,7 @@
       "sitecode": 52,
       "modelo": "marea_rdp_regre",
       "corrida_forecastdate": "2026-12-21T09:00:00",
-      "corid": 1264885,
+      "corid": 1264929,
       "n_puntos": 82,
       "serie": [
         {
