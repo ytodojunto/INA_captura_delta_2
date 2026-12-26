@@ -1,55 +1,15 @@
 {
-  "url_pedida": "https://alerta.ina.gob.ar/pub/datos/datos?timeStart=2026-12-24&timeEnd=2026-12-25&siteCode=19&varId=2&format=json",
+  "url_pedida": "https://alerta.ina.gob.ar/pub/datos/datos?timeStart=2026-12-25&timeEnd=2026-12-26&siteCode=19&varId=2&format=json",
   "respuesta_cruda": {
+    "title": "Mensaje de error",
+    "mensaje": "No se encontraron resultados que coincidan con los criterios",
     "requestHeader": {
       "request": "datos",
-      "timeStart": "2026-12-24",
-      "timeEnd": "2026-12-25",
+      "timeStart": "2026-12-25",
+      "timeEnd": "2026-12-26",
       "siteCode": "19",
       "varId": "2",
       "format": "json"
-    },
-    "responseHeader": {
-      "seriesid": 19,
-      "sitemetadata": {
-        "red_name": "escalas Prefectura Nacional",
-        "siteCode": 19,
-        "estacion_abrev": "CORR",
-        "geom": {
-          "type": "Point",
-          "coordinates": [
-            -58.8388696,
-            -27.46364349
-          ]
-        },
-        "redId": 10
-      },
-      "seriesmetadata": {
-        "unit_abrev": "m",
-        "procId": 1,
-        "varId": 2,
-        "unitId": 11,
-        "var_abrev": "altura",
-        "proc_abrev": "medicion",
-        "seriesId": 19
-      },
-      "responseTimestamp": "2026-12-25T13:17:49",
-      "timeEnd": "20261225T000000",
-      "seriesId": "19\n",
-      "sitecode": 19,
-      "timeStart": "20261224T000000",
-      "request": "datos",
-      "queryUrl": "request=datos&timeStart=2026-12-24&timeEnd=2026-12-25&siteCode=19&varId=2&format=json",
-      "creationTime": "2026-12-25T13:17:49-03:00"
-    },
-    "data": [
-      {
-        "obs_id": 30166471153,
-        "timestart": "2026-12-24T00:00:00",
-        "timeend": "2026-12-24T00:00:00",
-        "valor": 8.13,
-        "timeupdate": "2026-12-24T10:42:53.452251"
-      }
-    ]
+    }
   }
 }
