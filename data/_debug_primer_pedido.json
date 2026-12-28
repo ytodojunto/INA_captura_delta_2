@@ -1,31 +1,35 @@
 {
-  "url_pedida": "https://alerta.ina.gob.ar/pub/datos/datos?timeStart=2026-12-26&timeEnd=2026-12-27&siteCode=19&varId=2&format=json",
+  "url_pedida": "https://alerta.ina.gob.ar/pub/datos/datos?timeStart=2026-12-27&timeEnd=2026-12-28&siteCode=19&varId=2&format=json",
   "respuesta_cruda": {
     "requestHeader": {
       "request": "datos",
-      "timeStart": "2026-12-26",
-      "timeEnd": "2026-12-27",
+      "timeStart": "2026-12-27",
+      "timeEnd": "2026-12-28",
       "siteCode": "19",
       "varId": "2",
       "format": "json"
     },
     "responseHeader": {
-      "sitecode": 19,
       "seriesmetadata": {
         "var_abrev": "altura",
-        "seriesId": 19,
-        "varId": 2,
-        "proc_abrev": "medicion",
         "unit_abrev": "m",
+        "unitId": 11,
         "procId": 1,
-        "unitId": 11
+        "proc_abrev": "medicion",
+        "varId": 2,
+        "seriesId": 19
       },
+      "timeStart": "20261227T000000",
+      "sitecode": 19,
+      "responseTimestamp": "2026-12-28T16:49:54",
       "seriesId": "19\n",
+      "queryUrl": "request=datos&timeStart=2026-12-27&timeEnd=2026-12-28&siteCode=19&varId=2&format=json",
+      "creationTime": "2026-12-28T16:49:54-03:00",
       "sitemetadata": {
-        "redId": 10,
-        "red_name": "escalas Prefectura Nacional",
-        "estacion_abrev": "CORR",
         "siteCode": 19,
+        "red_name": "escalas Prefectura Nacional",
+        "redId": 10,
+        "estacion_abrev": "CORR",
         "geom": {
           "type": "Point",
           "coordinates": [
@@ -35,27 +39,23 @@
         }
       },
       "request": "datos",
-      "queryUrl": "request=datos&timeStart=2026-12-26&timeEnd=2026-12-27&siteCode=19&varId=2&format=json",
-      "responseTimestamp": "2026-12-27T12:54:41",
-      "timeEnd": "20261227T000000",
       "seriesid": 19,
-      "timeStart": "20261226T000000",
-      "creationTime": "2026-12-27T12:54:41-03:00"
+      "timeEnd": "20261228T000000"
     },
     "data": [
-      {
-        "obs_id": 30184847850,
-        "timestart": "2026-12-26T00:00:00",
-        "timeend": "2026-12-26T00:00:00",
-        "valor": 8.16,
-        "timeupdate": "2026-12-26T13:37:57.632892"
-      },
       {
         "obs_id": 30192450465,
         "timestart": "2026-12-27T00:00:00",
         "timeend": "2026-12-27T00:00:00",
         "valor": 8.23,
         "timeupdate": "2026-12-27T12:00:47.758591"
+      },
+      {
+        "obs_id": 30200912703,
+        "timestart": "2026-12-28T00:00:00",
+        "timeend": "2026-12-28T00:00:00",
+        "valor": 8.27,
+        "timeupdate": "2026-12-28T11:41:35.264367"
       }
     ]
   }

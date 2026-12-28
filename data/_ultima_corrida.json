@@ -1,106 +1,106 @@
 {
-  "inicio": "2026-12-27T15:54:39.120498Z",
+  "inicio": "2026-12-28T19:49:51.600075Z",
   "estaciones": {
     "corrientes": {
       "sitecode": 19,
       "filas_agregadas_esta_corrida": 2,
-      "sincronizado_hasta": "2026-12-27T15:54:39.120486"
+      "sincronizado_hasta": "2026-12-28T19:49:51.600064"
     },
     "barranqueras": {
       "sitecode": 20,
       "filas_agregadas_esta_corrida": 2,
-      "sincronizado_hasta": "2026-12-27T15:54:39.120486"
+      "sincronizado_hasta": "2026-12-28T19:49:51.600064"
     },
     "goya": {
       "sitecode": 23,
       "filas_agregadas_esta_corrida": 2,
-      "sincronizado_hasta": "2026-12-27T15:54:39.120486"
+      "sincronizado_hasta": "2026-12-28T19:49:51.600064"
     },
     "parana_ciudad": {
       "sitecode": 29,
       "filas_agregadas_esta_corrida": 2,
-      "sincronizado_hasta": "2026-12-27T15:54:39.120486"
+      "sincronizado_hasta": "2026-12-28T19:49:51.600064"
     },
     "santa_fe": {
       "sitecode": 30,
       "filas_agregadas_esta_corrida": 2,
-      "sincronizado_hasta": "2026-12-27T15:54:39.120486"
+      "sincronizado_hasta": "2026-12-28T19:49:51.600064"
     },
     "diamante": {
       "sitecode": 31,
       "filas_agregadas_esta_corrida": 2,
-      "sincronizado_hasta": "2026-12-27T15:54:39.120486"
+      "sincronizado_hasta": "2026-12-28T19:49:51.600064"
     },
     "victoria": {
       "sitecode": 32,
       "filas_agregadas_esta_corrida": 2,
-      "sincronizado_hasta": "2026-12-27T15:54:39.120486"
+      "sincronizado_hasta": "2026-12-28T19:49:51.600064"
     },
     "san_lorenzo_san_martin": {
       "sitecode": 33,
       "filas_agregadas_esta_corrida": 2,
-      "sincronizado_hasta": "2026-12-27T15:54:39.120486"
+      "sincronizado_hasta": "2026-12-28T19:49:51.600064"
     },
     "rosario": {
       "sitecode": 34,
       "filas_agregadas_esta_corrida": 2,
-      "sincronizado_hasta": "2026-12-27T15:54:39.120486"
+      "sincronizado_hasta": "2026-12-28T19:49:51.600064"
     },
     "villa_constitucion": {
       "sitecode": 35,
       "filas_agregadas_esta_corrida": 2,
-      "sincronizado_hasta": "2026-12-27T15:54:39.120486"
+      "sincronizado_hasta": "2026-12-28T19:49:51.600064"
     },
     "san_nicolas": {
       "sitecode": 36,
       "filas_agregadas_esta_corrida": 2,
-      "sincronizado_hasta": "2026-12-27T15:54:39.120486"
+      "sincronizado_hasta": "2026-12-28T19:49:51.600064"
     },
     "ramallo": {
       "sitecode": 37,
       "filas_agregadas_esta_corrida": 2,
-      "sincronizado_hasta": "2026-12-27T15:54:39.120486"
+      "sincronizado_hasta": "2026-12-28T19:49:51.600064"
     },
     "san_pedro": {
       "sitecode": 38,
       "filas_agregadas_esta_corrida": 2,
-      "sincronizado_hasta": "2026-12-27T15:54:39.120486"
+      "sincronizado_hasta": "2026-12-28T19:49:51.600064"
     },
     "baradero": {
       "sitecode": 39,
       "filas_agregadas_esta_corrida": 2,
-      "sincronizado_hasta": "2026-12-27T15:54:39.120486"
+      "sincronizado_hasta": "2026-12-28T19:49:51.600064"
     },
     "campana": {
       "sitecode": 41,
       "filas_agregadas_esta_corrida": 2,
-      "sincronizado_hasta": "2026-12-27T15:54:39.120486"
+      "sincronizado_hasta": "2026-12-28T19:49:51.600064"
     },
     "ibicuy": {
       "sitecode": 45,
       "filas_agregadas_esta_corrida": 2,
-      "sincronizado_hasta": "2026-12-27T15:54:39.120486"
+      "sincronizado_hasta": "2026-12-28T19:49:51.600064"
     },
     "martin_garcia": {
       "sitecode": 47,
       "filas_agregadas_esta_corrida": 2,
-      "sincronizado_hasta": "2026-12-27T15:54:39.120486"
+      "sincronizado_hasta": "2026-12-28T19:49:51.600064"
     },
     "san_fernando": {
       "sitecode": 52,
-      "filas_agregadas_esta_corrida": 264,
-      "sincronizado_hasta": "2026-12-27T15:54:39.120486"
+      "filas_agregadas_esta_corrida": 260,
+      "sincronizado_hasta": "2026-12-28T19:49:51.600064"
     },
     "buenos_aires": {
       "sitecode": 85,
-      "filas_agregadas_esta_corrida": 133,
-      "sincronizado_hasta": "2026-12-27T15:54:39.120486"
+      "filas_agregadas_esta_corrida": 176,
+      "sincronizado_hasta": "2026-12-28T19:49:51.600064"
     },
     "la_plata": {
       "sitecode": 86,
       "filas_agregadas_esta_corrida": 2,
-      "sincronizado_hasta": "2026-12-27T15:54:39.120486"
+      "sincronizado_hasta": "2026-12-28T19:49:51.600064"
     }
   },
-  "fin": "2026-12-27T15:55:46.071938Z"
+  "fin": "2026-12-28T19:51:00.139726Z"
 }
