@@ -1,61 +1,61 @@
 {
-  "url_pedida": "https://alerta.ina.gob.ar/pub/datos/datos?timeStart=2026-12-29&timeEnd=2026-12-30&siteCode=19&varId=2&format=json",
+  "url_pedida": "https://alerta.ina.gob.ar/pub/datos/datos?timeStart=2026-12-30&timeEnd=2026-12-31&siteCode=19&varId=2&format=json",
   "respuesta_cruda": {
     "requestHeader": {
       "request": "datos",
-      "timeStart": "2026-12-29",
-      "timeEnd": "2026-12-30",
+      "timeStart": "2026-12-30",
+      "timeEnd": "2026-12-31",
       "siteCode": "19",
       "varId": "2",
       "format": "json"
     },
     "responseHeader": {
+      "timeEnd": "20261231T000000",
+      "creationTime": "2026-12-31T13:59:37-03:00",
+      "seriesid": 19,
+      "sitecode": 19,
+      "timeStart": "20261230T000000",
+      "seriesmetadata": {
+        "proc_abrev": "medicion",
+        "var_abrev": "altura",
+        "procId": 1,
+        "seriesId": 19,
+        "unit_abrev": "m",
+        "varId": 2,
+        "unitId": 11
+      },
+      "responseTimestamp": "2026-12-31T13:59:38",
+      "seriesId": "19\n",
       "request": "datos",
-      "creationTime": "2026-12-30T13:51:25-03:00",
-      "responseTimestamp": "2026-12-30T13:51:25",
+      "queryUrl": "request=datos&timeStart=2026-12-30&timeEnd=2026-12-31&siteCode=19&varId=2&format=json",
       "sitemetadata": {
-        "estacion_abrev": "CORR",
+        "red_name": "escalas Prefectura Nacional",
         "redId": 10,
+        "estacion_abrev": "CORR",
         "geom": {
-          "type": "Point",
           "coordinates": [
             -58.8388696,
             -27.46364349
-          ]
+          ],
+          "type": "Point"
         },
-        "red_name": "escalas Prefectura Nacional",
         "siteCode": 19
-      },
-      "seriesid": 19,
-      "timeEnd": "20261230T000000",
-      "timeStart": "20261229T000000",
-      "sitecode": 19,
-      "seriesmetadata": {
-        "seriesId": 19,
-        "unitId": 11,
-        "unit_abrev": "m",
-        "varId": 2,
-        "proc_abrev": "medicion",
-        "var_abrev": "altura",
-        "procId": 1
-      },
-      "seriesId": "19\n",
-      "queryUrl": "request=datos&timeStart=2026-12-29&timeEnd=2026-12-30&siteCode=19&varId=2&format=json"
+      }
     },
     "data": [
-      {
-        "obs_id": 30209363534,
-        "timestart": "2026-12-29T00:00:00",
-        "timeend": "2026-12-29T00:00:00",
-        "valor": 8.31,
-        "timeupdate": "2026-12-29T11:45:21.218356"
-      },
       {
         "obs_id": 30217819930,
         "timestart": "2026-12-30T00:00:00",
         "timeend": "2026-12-30T00:00:00",
         "valor": 8.36,
         "timeupdate": "2026-12-30T11:47:19.540922"
+      },
+      {
+        "obs_id": 30228083402,
+        "timestart": "2026-12-31T00:00:00",
+        "timeend": "2026-12-31T00:00:00",
+        "valor": 8.38,
+        "timeupdate": "2026-12-31T11:42:57.344774"
       }
     ]
   }
